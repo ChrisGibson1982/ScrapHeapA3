@@ -1,0 +1,35 @@
+# Tasks: Monthly Underside Check
+
+**Input**: [spec.md](./spec.md), [plan.md](./plan.md)
+**Format**: `[ID] [P?] [Story] Description`
+
+## Phase 1: Setup
+
+- [ ] T001 Create `logs/underside-checks/TEMPLATE.md` (done in the initial commit; adjust as needed)
+- [ ] T002 [P] Agree the photo naming convention `YYYY-MM_area_angle.jpg` and create the `photos/` folder
+- [ ] T003 [P] Decide a fixed day each month for the check and set a recurring reminder
+
+## Phase 2: Baseline, December 2026 (US1)
+
+- [ ] T004 [US1] Support the car safely on axle stands on level ground
+- [ ] T005 [US1] Photograph and rate each area in the checklist, driver's side first, then rear, passenger side and front, then the centre floor
+- [ ] T006 [US1] Mark any area that could not be seen as "Not seen" and note what is needed to see it
+- [ ] T007 [US1] Save the baseline as `logs/underside-checks/2026-12.md`
+- [ ] T008 [US1] Send the baseline photos to Claude, labelled by area, for an opinion; record the reply in the log
+
+## Phase 3: Monthly routine (US2, US3)
+
+- [ ] T009 [US2] January 2027 check: repeat the photos and ratings, note changes since December
+- [ ] T010 [US2] February 2027 check
+- [ ] T011 [US2] March 2027 check, and review whether the weather is dry enough to start repair tasks (feature 001)
+- [ ] T012 [US3] For any area that has changed, send labelled photos to Claude for a severity opinion and cheapest sensible fix
+- [ ] T013 [US2] For any area rated Bubbling or flaking, or Perforated, raise a repair task under the relevant feature
+
+## Phase 4: Review (US4)
+
+- [ ] T014 [US4] Each December: write a yearly summary of trends and MOT readiness in `logs/underside-checks/summary-YYYY.md`
+- [ ] T015 [US4] Before each MOT: do an extra check of structural areas and previous repairs
+
+## Notes
+- More tasks will be added by the owner later.
+- Repairs are not done during the check; they follow in a dry spell.

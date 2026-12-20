@@ -7,7 +7,7 @@
 
 ## Summary
 
-A hole has rotted through low on the driver's side wheel arch / sill seam, with lifted underseal and seam sealer around it. Rust appears to be travelling along the seam and possibly inside the sill. The owner does not plan to have the area welded until it becomes an MOT failure, so the goal is to stop the corrosion spreading and keep the car passing MOTs for the next 3-5 years using DIY-grade repairs and protection.
+A hole has rotted through low on the driver's side wheel arch / sill seam, with lifted underseal and seam sealer around it. Rust appears to be travelling along the seam and possibly inside the sill. The owner cannot weld, and paying for welding is a last resort. The goal is to stop the corrosion spreading and keep the car passing MOTs for the next 3-5 years using DIY-grade repairs and protection. Bodywork waits for dry weather; inspection and photo assessment start now (see feature 003).
 
 ## User Scenarios & Testing
 
@@ -59,7 +59,7 @@ As the owner, I want a simple annual routine so protection does not degrade unno
 ### Edge Cases
 - Rust found to be extensive once cleaned back: stop DIY patching in that area and get a welding quote.
 - Weather turns wet or cold mid-repair: pause, cover, and resume in a dry window.
-- Tester refuses a non-welded patch at MOT: plan a welded repair; keep photos and records.
+- Tester refuses a non-welded patch at MOT: pay for a welded repair as a last resort; keep photos and records.
 - Rust reaches structural mounts (subframe, seatbelt, suspension): treat as MOT-critical, prioritise welding.
 
 ## Requirements
@@ -92,11 +92,11 @@ The following were answered using best judgement and should be reviewed:
 
 | # | Question | Assumed answer |
 |---|----------|----------------|
-| 1 | Is welding in scope? | No, not initially. Only if inspection shows structural rust or the MOT fails. |
+| 1 | Is welding in scope? | No. The owner cannot weld and would have to pay, so it is a last resort, used only if inspection shows structural rust or the MOT fails and DIY options are exhausted. |
 | 2 | Time horizon? | 3-5 years of continued road use. |
 | 3 | Who does the work? | Owner, DIY, on a driveway with axle stands. |
-| 4 | Budget? | Low: materials in the tens-of-pounds to low-hundreds range per task; welding quote only as a contingency. |
-| 5 | When? | First dry spell; inspection can start now, repair waits for dry weather. |
+| 4 | Budget? | Low: materials in the tens-of-pounds to low-hundreds range per task; paid welding only as a last resort. |
+| 5 | When? | Inspection and photo assessment start now; repair waits for a dry spell because it is currently wet. |
 | 6 | Is the car a daily driver? | Assumed it needs to stay road legal; downtime should be short. |
 | 7 | Scope beyond the driver's side arch? | Yes, a full underside inspection is included; further repair stories are added later by the owner. |
 | 8 | MOT strictness? | Assume a tester may fail non-welded repairs near structural areas. |

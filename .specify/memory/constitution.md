@@ -8,7 +8,7 @@ Project governing principles for keeping a 2006 Audi A3 (8P, UK car) solid and r
 Every repair is judged against the UK MOT corrosion rules. Work near structural areas (sills, subframe and suspension mounting points, seatbelt mounts, jacking points) must be done so it would survive a tester's inspection, or be clearly flagged as a likely future failure.
 
 ### II. Cheap, Durable, Honest
-Prefer the lowest-cost fix that genuinely lasts the planned 3-5 year horizon. Temporary fixes are allowed, but are labelled as temporary and given a revisit date. No cosmetic cover-ups of rotten metal.
+Prefer the lowest-cost fix that genuinely lasts the planned 3-5 year horizon. The owner cannot weld, so paid welding is a last resort after DIY options are exhausted. Temporary fixes are allowed, but are labelled as temporary and given a revisit date. No cosmetic cover-ups of rotten metal.
 
 ### III. Cut Back to Sound Metal
 Never fill, seal or paint over rust that has not been cleaned back to sound metal and treated. Trapped moisture is the enemy.

@@ -1,0 +1,31 @@
+# Underside Check: YYYY-MM
+
+**Date**:
+**Weather**:
+**Mileage**:
+**Checked by**:
+**Photos**: `photos/YYYY-MM_*`
+
+Ratings: Sound / Surface rust / Bubbling or flaking / Perforated / Not seen
+
+| # | Area | Rating | Change since last month | Notes and photo names |
+|---|------|--------|-------------------------|-----------------------|
+| 1 | Driver's side sill and seam | | | |
+| 2 | Passenger side sill and seam | | | |
+| 3 | Front driver's side arch | | | |
+| 4 | Rear driver's side arch (known hole) | | | |
+| 5 | Front passenger side arch | | | |
+| 6 | Rear passenger side arch | | | |
+| 7 | Front subframe and mounts | | | |
+| 8 | Rear subframe or axle mounts | | | |
+| 9 | Floor pan, front to back | | | |
+| 10 | Jacking points | | | |
+| 11 | Brake and fuel lines | | | |
+| 12 | Exhaust, flexi and joints | | | |
+| 13 | Previous repairs (patches, sealer, wax) | | | |
+
+## Changes and concerns
+
+## Tasks raised
+
+## Claude's opinion on photos (if asked)

@@ -1,0 +1,121 @@
+# Feature Specification: Monthly Underside Check
+
+**Feature Branch**: `003-monthly-underside-check`
+**Created**: 2026-12-20
+**Status**: Draft
+**Vehicle**: 2006 Audi A3 (8P), UK road car
+
+## Summary
+
+A repeatable monthly inspection of the whole underside, covering all sides of the car, so that rust is caught early, tracked over time, and handled with cheap DIY fixes before it needs paid welding. Supports the project goal: keep the car on the road for the next 3-5 years. The owner cannot weld, so early detection is the main defence.
+
+Each month the owner takes a standard set of photos and records a condition rating per area. Photos can be shared with Claude for an opinion; Claude compares them with earlier months and recommends actions.
+
+## User Scenarios & Testing
+
+### User Story 1 - Establish a baseline (Priority: P1)
+
+As the owner, I want a full set of baseline photos and ratings now, in wet weather, so future checks have something to compare against.
+
+**Why this priority**: Without a baseline, change over time cannot be judged.
+
+**Independent Test**: A baseline log exists with every area rated and at least one photo per area.
+
+**Acceptance Scenarios**:
+1. **Given** the car is safely supported, **When** every area in the checklist is photographed and rated, **Then** a baseline file exists in `logs/underside-checks/`.
+2. **Given** an area is hard to see, **When** it cannot be photographed, **Then** it is marked "not seen" and flagged for a better look later.
+
+---
+
+### User Story 2 - Monthly check and comparison (Priority: P2)
+
+As the owner, I want to repeat the same check each month and see what has changed.
+
+**Independent Test**: A new dated log exists each month, and every area shows whether it is the same, worse, or better than last month.
+
+**Acceptance Scenarios**:
+1. **Given** last month's log, **When** this month's photos and ratings are recorded, **Then** changes are noted per area.
+2. **Given** an area has worsened, **When** it is logged, **Then** a repair task is raised under the relevant feature.
+
+---
+
+### User Story 3 - Get an opinion on photos (Priority: P3)
+
+As the owner, I want to send photos to Claude with area labels and get a second opinion on severity and the cheapest sensible fix.
+
+**Independent Test**: Each photo set sent is labelled by area and month, and the reply is recorded in the log.
+
+---
+
+### User Story 4 - Escalation rules (Priority: P4)
+
+As the owner, I want clear triggers for when something moves from monitor to DIY repair to paid welding, so I do not over- or under-react.
+
+**Independent Test**: The escalation table in this spec is applied in each monthly log.
+
+---
+
+### Edge Cases
+- Weather is wet: do the check anyway if safe, but delay any repair work until dry.
+- Dirt, mud or underseal hides the metal: note it and plan a clean, rather than guessing.
+- New rust appears near structural areas (subframe mounts, seatbelt mounts, suspension mounts, jacking points): escalate immediately.
+- Brake or fuel lines are corroded: treat as safety-critical, not just MOT.
+
+## Requirements
+
+### Functional Requirements
+- **FR-001**: The check MUST be done once a month, with a dated log in `logs/underside-checks/YYYY-MM.md`.
+- **FR-002**: The check MUST cover all sides: driver's side, passenger side, front, rear, and the centre of the floor.
+- **FR-003**: Each area MUST be rated: Sound, Surface rust, Bubbling or flaking, or Perforated; or "Not seen".
+- **FR-004**: Photos MUST be named `YYYY-MM_area_angle.jpg` and stored in `photos/`.
+- **FR-005**: Each log MUST note changes compared with the previous month.
+- **FR-006**: Any area rated Bubbling or flaking, or Perforated, MUST result in a task under a feature.
+- **FR-007**: Safety rules apply: axle stands on level ground, never just a jack; eye protection when poking at rust.
+- **FR-008**: Photos sent to Claude for opinion SHOULD be labelled with area and month.
+
+### Areas to Check
+1. Driver's side sill and seam
+2. Passenger side sill and seam
+3. Front driver's side arch
+4. Rear driver's side arch (including the known hole)
+5. Front passenger side arch
+6. Rear passenger side arch
+7. Front subframe and mounting points
+8. Rear subframe or axle mounting points
+9. Floor pan, front to back
+10. Jacking points
+11. Brake lines and fuel lines
+12. Exhaust, including the flexi and joints (links to feature 002)
+13. Previous repairs (patches, sealer, wax coverage)
+
+### Escalation Guide
+
+| Rating | Meaning | Action |
+|--------|---------|--------|
+| Sound | Paint, underseal or metal intact | Monitor |
+| Surface rust | Orange dusting or light scale | Clean, treat and wax when dry |
+| Bubbling or flaking | Rust under paint or underseal | DIY repair task when dry |
+| Perforated | Holes through the metal | DIY patch and seal; if structural, last-resort paid welding |
+| Structural or safety-critical | Mounts, seatbelt points, brake or fuel lines | Prioritise immediately; get advice and consider welding |
+
+### Key Entities
+- **Check Log**: a monthly file with ratings, photos and changes.
+- **Area Rating**: condition of one area for one month.
+- **Photo Set**: labelled images for an area and month.
+
+## Success Criteria
+- **SC-001**: A log exists for every month of the 3-5 year period.
+- **SC-002**: No area gets worse for more than one month without a task being raised.
+- **SC-003**: Rust is caught early enough that paid welding is avoided, or at least planned well ahead.
+- **SC-004**: The car passes MOTs for 3-5 years with no surprise corrosion failures.
+
+## Assumptions and Auto-Answered Questions (for owner review)
+
+| # | Question | Assumed answer |
+|---|----------|----------------|
+| 1 | How often? | Monthly, around the same date each month. |
+| 2 | Start when? | Now, as a baseline, even though the weather is wet. |
+| 3 | Do repairs happen during the check? | No, checks only observe, photograph and rate; repairs follow when dry. |
+| 4 | Where are photos kept? | `photos/` in this repo, plus labelled photos sent to Claude when an opinion is wanted. |
+| 5 | Is a lift needed? | No; axle stands on level ground, a torch and a phone camera are enough. |
+| 6 | Reminders? | Not set up yet; a recurring calendar reminder could be added later. |

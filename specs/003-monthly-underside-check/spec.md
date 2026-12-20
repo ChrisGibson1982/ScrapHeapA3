@@ -3,7 +3,7 @@
 **Feature Branch**: `003-monthly-underside-check`
 **Created**: 2026-12-20
 **Status**: Draft
-**Vehicle**: 2006 Audi A3 (8P), UK road car
+**Vehicle**: 2006 Audi A3 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P, UK road car (see [reference](../../docs/reference.md))
 
 ## Summary
 
@@ -119,3 +119,18 @@ As the owner, I want clear triggers for when something moves from monitor to DIY
 | 4 | Where are photos kept? | `photos/` in this repo, plus labelled photos sent to Claude when an opinion is wanted. |
 | 5 | Is a lift needed? | No; axle stands on level ground, a torch and a phone camera are enough. |
 | 6 | Reminders? | Not set up yet; a recurring calendar reminder could be added later. |
+
+## Reference Links
+
+Full list in [docs/reference.md](../../docs/reference.md). The most useful for this feature:
+
+- [Video: Buying advice, Audi A3 (8P) 2003-2012, common issues and inspection](https://www.youtube.com/watch?v=eH8Pu-gSHZM)
+- [Video: Audi A3 8P common problems, buyers guide](https://www.youtube.com/watch?v=rf-O1VYF1z0)
+- [Video: Under carriage quick inspection, how to spot problems](https://www.youtube.com/watch?v=uHughZ0XKIA)
+- [Video (short): suspension rust warning for VW group cars including the A3](https://www.youtube.com/watch?v=G2pNwpwqMps)
+- [Autodoc: Audi A3 jacking points](https://www.autodoc.co.uk/info/audi-a3-jacking-points)
+- [AudiWorld: Audi A3, how to jack up your car](https://www.audiworld.com/how-tos/a/audi-a3-how-to-jack-up-your-car-421220)
+- [MOT manual, Section 6: body, structure and attachments](https://gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/6-body-structure-and-attachments)
+- [Images: Audi A3 8P underside](https://www.google.com/search?tbm=isch&q=Audi+A3+8P+underside)
+- [Images: Audi A3 8P subframe](https://www.google.com/search?tbm=isch&q=Audi+A3+8P+subframe)
+- [Videos: Audi A3 8P underside inspection](https://www.youtube.com/results?search_query=Audi+A3+8P+underside+inspection)

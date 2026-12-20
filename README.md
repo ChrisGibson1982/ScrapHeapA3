@@ -1,6 +1,8 @@
 # ScrapHeapA3
 
-Project tracking for keeping a 2006 Audi A3 (8P, UK car) solid and MOT-legal, managed with the Spec Kit layout.
+Project tracking for keeping a 2006 Audi A3 2.0 TFSI (BWA engine, 6-speed DSG, RHD, believed 8P, UK car) solid and MOT-legal, managed with the Spec Kit layout.
+
+Parts, areas, videos and images to help identify things: [docs/reference.md](docs/reference.md).
 
 ## Structure
 - `.specify/memory/constitution.md`: project principles

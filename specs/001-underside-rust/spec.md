@@ -3,7 +3,7 @@
 **Feature Branch**: `001-underside-rust`
 **Created**: 2026-12-20
 **Status**: Draft
-**Vehicle**: 2006 Audi A3 (8P), UK road car
+**Vehicle**: 2006 Audi A3 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P, UK road car (see [reference](../../docs/reference.md))
 
 ## Summary
 
@@ -101,4 +101,18 @@ The following were answered using best judgement and should be reviewed:
 | 7 | Scope beyond the driver's side arch? | Yes, a full underside inspection is included; further repair stories are added later by the owner. |
 | 8 | MOT strictness? | Assume a tester may fail non-welded repairs near structural areas. |
 | 9 | Documentation? | Photo log plus a markdown maintenance log in this repo. |
-| 10 | Vehicle year? | 2006, per the owner's latest message. |
+| 10 | Vehicle? | 2006 A3 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P; confirm via VIN (7th and 8th characters `8P`) and whether it is a 3-door or Sportback. |
+
+## Reference Links
+
+Full list in [docs/reference.md](../../docs/reference.md). The most useful for this feature:
+
+- [MOT manual, Appendix A: structural integrity and corrosion](https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/appendix-a-structural-integrity-and-corrosion)
+- [Video: How to repair a rusted wheel arch](https://www.youtube.com/watch?v=zFXXC48YJ-8)
+- [Video: Glue-on wheel arch rust repair panels with panel adhesive](https://www.youtube.com/watch?v=l3RztfKsrUw)
+- [Video: How to do a rust repair on a wheel arch / rear quarter](https://www.youtube.com/watch?v=A_HVf6tpRLw)
+- [Video: Cavity wax, rust proofing the sills from the inside](https://www.youtube.com/watch?v=MXDz5SiFuOc)
+- [Video: Front wheel arch liner replacement and mud/rust trap, 2010 A3 8P Sportback](https://www.youtube.com/watch?v=-XBRG2U_Y90)
+- [Sill repair panel, A3 8P (shows the sill shape)](https://easyparts.online/sill-repair-panel-for-audi-a3-8p-2003-2012-left-right-symmetrical-9036)
+- [Images: Audi A3 8P rear wheel arch rust](https://www.google.com/search?tbm=isch&q=Audi+A3+8P+rear+wheel+arch+rust)
+- [Images: Audi A3 8P sill](https://www.google.com/search?tbm=isch&q=Audi+A3+8P+sill+rust)

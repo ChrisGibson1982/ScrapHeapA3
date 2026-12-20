@@ -8,6 +8,8 @@
 
 Ratings: Sound / Surface rust / Bubbling or flaking / Perforated / Not seen
 
+Not sure what an area or part looks like? See [docs/reference.md](../../docs/reference.md) for images, videos and diagrams.
+
 | # | Area | Rating | Change since last month | Notes and photo names |
 |---|------|--------|-------------------------|-----------------------|
 | 1 | Driver's side sill and seam | | | |

@@ -3,7 +3,7 @@
 **Feature Branch**: `002-exhaust-blow`
 **Created**: 2026-12-20
 **Status**: Draft
-**Vehicle**: 2006 Audi A3 (8P), UK road car
+**Vehicle**: 2006 Audi A3 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P, UK road car (see [reference](../../docs/reference.md))
 
 ## Summary
 
@@ -86,4 +86,15 @@ As the owner, I want to recheck the repair after some driving so I know it has s
 | 3 | Is the car safe to drive meanwhile? | Assumed yes for short trips, but exhaust gas leaks should be fixed promptly; avoid long drives with windows closed if fumes enter the cabin. |
 | 4 | Part sourcing? | New gaskets plus a replacement flexi or section if inspection shows it has failed. |
 | 5 | Priority vs rust feature? | Treated as a separate, smaller feature; can be done in parallel on the same stands session. |
-| 6 | Engine/exhaust specifics? | Not yet confirmed; see the audi-a3 notes for engine details. |
+| 6 | Engine/exhaust specifics? | Confirmed by the owner: 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P. The exact exhaust layout still needs checking on the car. |
+
+## Reference Links
+
+Full list in [docs/reference.md](../../docs/reference.md). The most useful for this feature:
+
+- [Autodoc: Changing exhaust flex pipe on an Audi A3](https://club.autodoc.co.uk/manuals/exhaust-system/flex-pipe/audi/a3) (generic A3 guide, check it matches the 8P)
+- [Video: Audi A3 exhaust silencer replacement (8PA)](https://www.youtube.com/watch?v=c8Sxwbq86Eg)
+- [Video: VW / Audi exhaust sleeve and clamp replacement guide](https://www.youtube.com/watch?v=DltEOHxOVSk)
+- [Images: Audi A3 8P exhaust system layout](https://www.google.com/search?tbm=isch&q=Audi+A3+8P+exhaust+system+layout)
+- [Images: Audi A3 2.0 TFSI BWA exhaust flexi](https://www.google.com/search?tbm=isch&q=Audi+A3+2.0+TFSI+BWA+exhaust+flexi)
+- [Videos: Audi A3 exhaust flexi replacement](https://www.youtube.com/results?search_query=Audi+A3+2.0+TFSI+exhaust+flexi+replacement)

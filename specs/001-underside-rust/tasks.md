@@ -1,0 +1,46 @@
+# Tasks: Underside Rust
+
+**Input**: [spec.md](./spec.md), [plan.md](./plan.md)
+**Format**: `[ID] [P?] [Story] Description` where `[P]` means it can be done in parallel.
+
+## Phase 1: Preparation
+
+- [ ] T001 Pick a dry, ideally 10C+ weather window for the repair; note it in `logs/maintenance.md`
+- [ ] T002 Buy PPE and tools: axle stands, wire cup brush / flap discs, rivet gun or self-tapping screws, caulking gun, cavity wax spray kit with flexible lance
+- [ ] T003 [P] Buy materials: rust converter, zinc-rich or epoxy primer, sheet steel or repair panel, panel adhesive, seam sealer, topcoat
+- [ ] T004 [P] Buy protection products: cavity wax and wax-based underbody coating (not bitumen underseal)
+- [ ] T005 Raise the car safely on axle stands with the wheel off the driver's side
+
+## Phase 2: Inspection (US2)
+
+- [ ] T006 [US2] Take close-up before photos of the driver's side arch hole and surrounding area from several angles
+- [ ] T007 [US2] Screwdriver-test around the hole, sill edge and jacking point for soft or holey metal; record findings
+- [ ] T008 [US2] Inspect the rest of the underside: both sills, all four arches, subframe mounts, floor pan, brake and fuel lines; log each area as sound / surface rust / perforated in `logs/inspection.md`
+- [ ] T009 [US2] If structural areas are affected, get a local welding quote and note it in `logs/inspection.md`
+
+## Phase 3: Repair the driver's side arch hole (US1)
+
+- [ ] T010 [US1] Remove loose underseal, flaking paint and rust around the hole back to sound metal
+- [ ] T011 [US1] Apply rust converter to remaining surface rust and leave to cure per product instructions
+- [ ] T012 [US1] Prime cleaned metal with zinc-rich or epoxy primer
+- [ ] T013 [US1] Cut and shape a steel patch (or fit a repair panel) to overlap the hole onto sound metal
+- [ ] T014 [US1] Bond the patch with panel adhesive and fix with rivets or self-tapping screws
+- [ ] T015 [US1] Seal patch edges and seams with seam sealer
+- [ ] T016 [US1] Topcoat the repair and take after photos
+
+## Phase 4: Protection (US3)
+
+- [ ] T017 [US3] Apply cavity wax inside the driver's side sill via drain and access holes
+- [ ] T018 [P] [US3] Apply cavity wax inside the passenger side sill
+- [ ] T019 [US3] Apply wax-based underbody coating over the repair and other exposed, cleaned areas
+- [ ] T020 [US3] Record products used, dates and photos in `logs/maintenance.md`
+
+## Phase 5: Maintenance (US4)
+
+- [ ] T021 [US4] After each winter: wash out arches and sills, inspect the repair, and top up cavity wax
+- [ ] T022 [US4] Review MOT advisories and decide whether a welded repair should be scheduled
+
+## Notes
+- More tasks will be added by the owner later.
+- Keep before/during/after photos in `photos/`.
+- Pause repair tasks if the weather turns wet or cold.

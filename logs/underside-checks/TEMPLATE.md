@@ -18,7 +18,7 @@ Annotated photos this month: (link them here, from `images/annotated/YYYY-MM/`)
 |---|------|--------|-------------------------|-----------------------|
 | 1 | Driver's side sill and seam | | | |
 | 2 | Passenger side sill and seam | | | |
-| 3 | Front driver's side arch | | | |
+| 3 | Front driver's side arch (known hole) | | | |
 | 4 | Rear driver's side arch | | | |
 | 5 | Front passenger side arch | | | |
 | 6 | Rear passenger side arch | | | |

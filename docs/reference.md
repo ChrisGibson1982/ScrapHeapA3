@@ -11,7 +11,7 @@
 
 ## Images
 - [Underside overview with the 13 checklist areas numbered](../images/reference/underside-overview.png)
-- [Annotated photo: driver's side arch hole, December 2026](../images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg)
+- [Annotated photo: front driver's side arch hole, December 2026](../images/annotated/2026-12/2026-12_front-driver-arch_hole_closeup_annotated.jpg)
 - How to annotate your own photos: [annotating-photos.md](annotating-photos.md)
 
 ## About these links

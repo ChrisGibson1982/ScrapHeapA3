@@ -17,8 +17,9 @@
 - [ ] T007 [US2] Screwdriver-test around the hole, sill edge and jacking point for soft or holey metal; record findings
 - [ ] T008 [US2] Inspect the rest of the underside: both sills, all four arches, subframe mounts, floor pan, brake and fuel lines; log each area as sound / surface rust / perforated in `logs/inspection.md`
 - [ ] T009 [US2] If structural areas are affected, note it in `logs/inspection.md` and get a local welding quote as a last resort (the owner cannot weld; DIY options come first)
+- [ ] T023 [US2] Check whether the front driver's side wheel arch liner can be removed to see behind it and clear out trapped mud, which holds moisture against the arch and sill end (see the 8P arch liner video in `docs/reference.md`)
 
-## Phase 3: Repair the driver's side arch hole (US1)
+## Phase 3: Repair the front driver's side arch hole (US1)
 
 > Blocked until the weather is dry (see T001). It is wet at the moment, so inspection (Phase 2) and the monthly checks in feature 003 come first.
 

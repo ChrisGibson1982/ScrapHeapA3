@@ -81,7 +81,7 @@ The numbers below match this overview diagram (view from above, front at the top
 
 ![Underside overview with the 13 checklist areas numbered](../../images/reference/underside-overview.png)
 
-Marked-up photos of the real car are stored in `images/annotated/`. Example: [driver's side arch hole, December 2026](../../images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg). How the annotating works is explained in [docs/annotating-photos.md](../../docs/annotating-photos.md).
+Marked-up photos of the real car are stored in `images/annotated/`. Example: [front driver's side arch hole, December 2026](../../images/annotated/2026-12/2026-12_front-driver-arch_hole_closeup_annotated.jpg). How the annotating works is explained in [docs/annotating-photos.md](../../docs/annotating-photos.md).
 
 ### Areas to Check
 1. Driver's side sill and seam
@@ -98,7 +98,7 @@ Marked-up photos of the real car are stored in `images/annotated/`. Example: [dr
 12. Exhaust, including the flexi and joints (links to feature 002)
 13. Previous repairs (patches, sealer, wax coverage)
 
-The known hole is on the driver's side arch (area 3 or 4); the owner is to confirm whether it is the front or rear arch.
+The known hole is on the front driver's side arch (area 3).
 
 ### Escalation Guide
 

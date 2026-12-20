@@ -1,6 +1,6 @@
 {
-  "source": "photos/2026-12_driver-arch_hole_closeup.jpg",
-  "output": "images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg",
+  "source": "photos/2026-12_front-driver-arch_hole_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-driver-arch_hole_closeup_annotated.jpg",
   "items": [
     {
       "n": 1, "shape": "ellipse", "box": [750, 470, 1290, 800], "color": "red", "badge": [740, 470],

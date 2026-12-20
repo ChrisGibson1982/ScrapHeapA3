@@ -15,7 +15,7 @@ This repo is public, so anything committed is visible to everyone. Before commit
 | `images/reference/` | Generic reference images, such as the underside overview diagram. |
 
 ## Naming
-`YYYY-MM_area_angle.jpg`, for example `2026-12_driver-arch_hole_closeup.jpg`. The annotated copy adds `_annotated` and lives in `images/annotated/YYYY-MM/`.
+`YYYY-MM_area_angle.jpg`, for example `2026-12_front-driver-arch_hole_closeup.jpg`. The annotated copy adds `_annotated` and lives in `images/annotated/YYYY-MM/`.
 
 ## Marking colours
 | Colour | Meaning |
@@ -38,7 +38,7 @@ If you would rather do it yourself:
 python3 tools/strip_exif.py my-photo.jpg photos/2026-12_area_angle.jpg
 python3 tools/annotate_photo.py images/annotated/2026-12/2026-12_area_angle.json
 ```
-The second command reads a JSON file listing shapes (ellipse, rect or polygon), their pixel coordinates, a colour, a badge position and a label. The existing `2026-12_driver-arch_hole_closeup.json` is a worked example. Both scripts need Pillow (`pip install Pillow`).
+The second command reads a JSON file listing shapes (ellipse, rect or polygon), their pixel coordinates, a colour, a badge position and a label. The existing `2026-12_front-driver-arch_hole_closeup.json` is a worked example. Both scripts need Pillow (`pip install Pillow`).
 
 ## Worked example
-[Driver's side arch hole, December 2026](../images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg)
+[Front driver's side arch hole, December 2026](../images/annotated/2026-12/2026-12_front-driver-arch_hole_closeup_annotated.jpg)

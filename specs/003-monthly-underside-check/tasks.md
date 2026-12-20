@@ -36,7 +36,7 @@
 - [ ] T017 Remove location metadata from each photo with `tools/strip_exif.py` (the repo is public) and save it in `photos/` using the naming convention
 - [ ] T018 Send the photos to Claude with the area number; Claude saves marked-up copies in `images/annotated/YYYY-MM/` (circling drain holes, seams and suspect spots)
 - [ ] T019 Link the annotated images in that month's log
-- [ ] T020 Confirm whether the known hole is on the front (area 3) or rear (area 4) driver's side arch, and relabel the December photo and log accordingly
+- [x] T020 Confirm whether the known hole is on the front (area 3) or rear (area 4) driver's side arch. Confirmed: front driver's side arch (area 3); December photo files relabelled
 - [ ] T021 Take close-ups of each sill drain hole and the exhaust flexi and joints for the annotated set (supports feature 002)
 
 ## Notes

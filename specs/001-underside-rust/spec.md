@@ -7,7 +7,7 @@
 
 ## Summary
 
-A hole has rotted through low on the driver's side wheel arch / sill seam, with lifted underseal and seam sealer around it. Rust appears to be travelling along the seam and possibly inside the sill. The owner cannot weld, and paying for welding is a last resort. The goal is to stop the corrosion spreading and keep the car passing MOTs for the next 3-5 years using DIY-grade repairs and protection. Bodywork waits for dry weather; inspection and photo assessment start now (see feature 003).
+A hole has rotted through low on the front driver's side wheel arch / sill seam, with lifted underseal and seam sealer around it. Rust appears to be travelling along the seam and possibly inside the sill. The owner cannot weld, and paying for welding is a last resort. The goal is to stop the corrosion spreading and keep the car passing MOTs for the next 3-5 years using DIY-grade repairs and protection. Bodywork waits for dry weather; inspection and photo assessment start now (see feature 003).
 
 ## User Scenarios & Testing
 
@@ -102,7 +102,7 @@ The following were answered using best judgement and should be reviewed:
 | 8 | MOT strictness? | Assume a tester may fail non-welded repairs near structural areas. |
 | 9 | Documentation? | Photo log plus a markdown maintenance log in this repo. |
 | 10 | Vehicle? | 2006 A3 Sportback (5-door) 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P (8PA); confirm via the VIN (7th and 8th characters `8P`). |
-| 11 | Which arch is the hole on? | Driver's side; not yet confirmed whether front or rear. See the annotated photo in [docs/annotating-photos.md](../../docs/annotating-photos.md). |
+| 11 | Which arch is the hole on? | The front driver's side arch (area 3 on the checklist), confirmed by the owner. See the annotated photo in [docs/annotating-photos.md](../../docs/annotating-photos.md). |
 
 ## Reference Links
 

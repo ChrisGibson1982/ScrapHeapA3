@@ -30,6 +30,15 @@
 - [ ] T014 [US4] Each December: write a yearly summary of trends and MOT readiness in `logs/underside-checks/summary-YYYY.md`
 - [ ] T015 [US4] Before each MOT: do an extra check of structural areas and previous repairs
 
+## Phase 5: Annotated photos (supports US1 to US3)
+
+- [ ] T016 Photograph each of the 13 areas: one wide shot showing where it is on the car and one close-up, using a torch
+- [ ] T017 Remove location metadata from each photo with `tools/strip_exif.py` (the repo is public) and save it in `photos/` using the naming convention
+- [ ] T018 Send the photos to Claude with the area number; Claude saves marked-up copies in `images/annotated/YYYY-MM/` (circling drain holes, seams and suspect spots)
+- [ ] T019 Link the annotated images in that month's log
+- [ ] T020 Confirm whether the known hole is on the front (area 3) or rear (area 4) driver's side arch, and relabel the December photo and log accordingly
+- [ ] T021 Take close-ups of each sill drain hole and the exhaust flexi and joints for the annotated set (supports feature 002)
+
 ## Notes
 - More tasks will be added by the owner later.
 - Repairs are not done during the check; they follow in a dry spell.

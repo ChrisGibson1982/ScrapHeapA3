@@ -3,7 +3,7 @@
 **Feature Branch**: `001-underside-rust`
 **Created**: 2026-12-20
 **Status**: Draft
-**Vehicle**: 2006 Audi A3 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P, UK road car (see [reference](../../docs/reference.md))
+**Vehicle**: 2006 Audi A3 Sportback (5-door) 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P (8PA), UK road car (see [reference](../../docs/reference.md))
 
 ## Summary
 
@@ -101,7 +101,8 @@ The following were answered using best judgement and should be reviewed:
 | 7 | Scope beyond the driver's side arch? | Yes, a full underside inspection is included; further repair stories are added later by the owner. |
 | 8 | MOT strictness? | Assume a tester may fail non-welded repairs near structural areas. |
 | 9 | Documentation? | Photo log plus a markdown maintenance log in this repo. |
-| 10 | Vehicle? | 2006 A3 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P; confirm via VIN (7th and 8th characters `8P`) and whether it is a 3-door or Sportback. |
+| 10 | Vehicle? | 2006 A3 Sportback (5-door) 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P (8PA); confirm via the VIN (7th and 8th characters `8P`). |
+| 11 | Which arch is the hole on? | Driver's side; not yet confirmed whether front or rear. See the annotated photo in [docs/annotating-photos.md](../../docs/annotating-photos.md). |
 
 ## Reference Links
 

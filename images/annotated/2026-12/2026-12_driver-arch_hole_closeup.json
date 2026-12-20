@@ -1,0 +1,28 @@
+{
+  "source": "photos/2026-12_driver-arch_hole_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1, "shape": "ellipse", "box": [750, 470, 1290, 800], "color": "red", "badge": [740, 470],
+      "label": "Hole through the metal. Cut back to sound metal around it, then patch and seal (feature 001)."
+    },
+    {
+      "n": 2, "shape": "ellipse", "box": [1350, 450, 1540, 730], "color": "amber", "badge": [1560, 450],
+      "label": "Yellow-green residue at the edge of the hole. Note what it is (old sealer, wax or fluid) before cleaning."
+    },
+    {
+      "n": 3, "shape": "polygon",
+      "points": [[1110, 1215], [1330, 1020], [1560, 850], [1650, 790], [1670, 860], [1480, 1010], [1290, 1180], [1180, 1240]],
+      "color": "red", "badge": [1110, 1255],
+      "label": "Open dark gap along the seam. Shine a torch in and screwdriver-test for soft metal; the rust may run inside the sill."
+    },
+    {
+      "n": 4, "shape": "ellipse", "box": [1540, 660, 1700, 800], "color": "amber", "badge": [1730, 650],
+      "label": "Lifted, peeling underseal. Tap and probe for rust bubbling underneath, and check how far it extends."
+    },
+    {
+      "n": 4, "shape": "ellipse", "box": [640, 1400, 900, 1560], "color": "amber", "badge": [610, 1400],
+      "label": "Lifted, peeling underseal. Tap and probe for rust bubbling underneath, and check how far it extends."
+    }
+  ]
+}

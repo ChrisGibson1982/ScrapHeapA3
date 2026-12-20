@@ -1,8 +1,10 @@
 # ScrapHeapA3
 
-Project tracking for keeping a 2006 Audi A3 2.0 TFSI (BWA engine, 6-speed DSG, RHD, believed 8P, UK car) solid and MOT-legal, managed with the Spec Kit layout.
+Project tracking for keeping a 2006 Audi A3 Sportback (5-door) 2.0 TFSI (BWA engine, 6-speed DSG, RHD, believed 8P, UK car) solid and MOT-legal, managed with the Spec Kit layout.
 
-Parts, areas, videos and images to help identify things: [docs/reference.md](docs/reference.md).
+Parts, areas, videos and images to help identify things: [docs/reference.md](docs/reference.md). How photos are annotated and stored: [docs/annotating-photos.md](docs/annotating-photos.md).
+
+![Underside overview with the 13 checklist areas numbered](images/reference/underside-overview.png)
 
 ## Structure
 - `.specify/memory/constitution.md`: project principles
@@ -10,6 +12,9 @@ Parts, areas, videos and images to help identify things: [docs/reference.md](doc
 - `specs/002-exhaust-blow/`: the "Exhaust blow" feature (spec, plan, tasks)
 - `specs/003-monthly-underside-check/`: the monthly underside check (spec, plan, tasks)
 - `logs/underside-checks/`: monthly check logs, starting from `TEMPLATE.md`
+- `photos/`: clean copies of photos (location metadata removed)
+- `images/`: `reference/` for diagrams, `annotated/` for marked-up photos
+- `tools/`: small Python scripts for the diagram, stripping photo metadata and annotating photos
 
 ## Features
 - **001 Underside rust**: seal and protect the rotted driver's side arch/sill area, inspect the full underside, and keep the car on the road for 3-5 years before any welding is needed.

@@ -4,10 +4,15 @@
 - **Car**: 2006 Audi A3, UK, right-hand drive (RHD)
 - **Engine**: 2.0 TFSI petrol, engine code BWA
 - **Gearbox**: 6-speed DSG
+- **Body**: 5-door Sportback (8PA)
 - **Generation**: believed to be the 8P (2003-2012). The BWA 2.0 TFSI is an 8P-era engine, so this fits.
-- **To confirm**:
-  - Check the VIN: the 7th and 8th characters should read `8P`.
-  - Check whether it is a 3-door (8P) or 5-door Sportback (8PA). Some parts, such as sill panels and door-area trim, differ between them.
+- **To confirm**: check the VIN; the 7th and 8th characters should read `8P`.
+- **Note**: some links below are for the 3-door or are generic, and parts such as sill panels and door-area trim can differ on the Sportback, so check any part against your car.
+
+## Images
+- [Underside overview with the 13 checklist areas numbered](../images/reference/underside-overview.png)
+- [Annotated photo: driver's side arch hole, December 2026](../images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg)
+- How to annotate your own photos: [annotating-photos.md](annotating-photos.md)
 
 ## About these links
 Links were found by searching and chosen by title; they have not all been watched or read in full. Some are generic (not 8P specific), so check they match your car before following any steps. Video and image search shortcuts at the bottom always return current results.

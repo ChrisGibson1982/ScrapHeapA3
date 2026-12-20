@@ -3,7 +3,7 @@
 **Feature Branch**: `003-monthly-underside-check`
 **Created**: 2026-12-20
 **Status**: Draft
-**Vehicle**: 2006 Audi A3 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P, UK road car (see [reference](../../docs/reference.md))
+**Vehicle**: 2006 Audi A3 Sportback (5-door) 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P (8PA), UK road car (see [reference](../../docs/reference.md))
 
 ## Summary
 
@@ -72,12 +72,22 @@ As the owner, I want clear triggers for when something moves from monitor to DIY
 - **FR-006**: Any area rated Bubbling or flaking, or Perforated, MUST result in a task under a feature.
 - **FR-007**: Safety rules apply: axle stands on level ground, never just a jack; eye protection when poking at rust.
 - **FR-008**: Photos sent to Claude for opinion SHOULD be labelled with area and month.
+- **FR-009**: Photos committed to the repo MUST have location metadata removed first (the repo is public); marked-up copies go in `images/annotated/YYYY-MM/` and originals in `photos/` are never edited.
+- **FR-010**: Marked-up photos SHOULD use the standard colours (red damage, amber check closer, green drain or access hole, blue wax access point) with a numbered legend.
+
+### Visual Guide
+
+The numbers below match this overview diagram (view from above, front at the top; right-hand-drive, so the driver's side is on the right):
+
+![Underside overview with the 13 checklist areas numbered](../../images/reference/underside-overview.png)
+
+Marked-up photos of the real car are stored in `images/annotated/`. Example: [driver's side arch hole, December 2026](../../images/annotated/2026-12/2026-12_driver-arch_hole_closeup_annotated.jpg). How the annotating works is explained in [docs/annotating-photos.md](../../docs/annotating-photos.md).
 
 ### Areas to Check
 1. Driver's side sill and seam
 2. Passenger side sill and seam
 3. Front driver's side arch
-4. Rear driver's side arch (including the known hole)
+4. Rear driver's side arch
 5. Front passenger side arch
 6. Rear passenger side arch
 7. Front subframe and mounting points
@@ -87,6 +97,8 @@ As the owner, I want clear triggers for when something moves from monitor to DIY
 11. Brake lines and fuel lines
 12. Exhaust, including the flexi and joints (links to feature 002)
 13. Previous repairs (patches, sealer, wax coverage)
+
+The known hole is on the driver's side arch (area 3 or 4); the owner is to confirm whether it is the front or rear arch.
 
 ### Escalation Guide
 

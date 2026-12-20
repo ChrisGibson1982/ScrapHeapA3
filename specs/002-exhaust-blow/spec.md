@@ -3,7 +3,7 @@
 **Feature Branch**: `002-exhaust-blow`
 **Created**: 2026-12-20
 **Status**: Draft
-**Vehicle**: 2006 Audi A3 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P, UK road car (see [reference](../../docs/reference.md))
+**Vehicle**: 2006 Audi A3 Sportback (5-door) 2.0 TFSI (BWA), 6-speed DSG, RHD, believed 8P (8PA), UK road car (see [reference](../../docs/reference.md))
 
 ## Summary
 
@@ -12,6 +12,8 @@ The exhaust is blowing (leaking exhaust gas) somewhere in the system. Advice rec
 1. The flexi (flexible section of the exhaust) has failed from age or from being disturbed.
 2. Old gaskets were reused when the exhaust was last worked on.
 3. Joints were not tightened properly.
+
+A practical tip from the owner's brother (a mechanic): look for black staining to find where it is blowing.
 
 The goal is to locate the leak, fix it with the correct parts, and confirm it no longer blows or fails the MOT.
 
@@ -86,7 +88,7 @@ As the owner, I want to recheck the repair after some driving so I know it has s
 | 3 | Is the car safe to drive meanwhile? | Assumed yes for short trips, but exhaust gas leaks should be fixed promptly; avoid long drives with windows closed if fumes enter the cabin. |
 | 4 | Part sourcing? | New gaskets plus a replacement flexi or section if inspection shows it has failed. |
 | 5 | Priority vs rust feature? | Treated as a separate, smaller feature; can be done in parallel on the same stands session. |
-| 6 | Engine/exhaust specifics? | Confirmed by the owner: 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P. The exact exhaust layout still needs checking on the car. |
+| 6 | Engine/exhaust specifics? | Confirmed by the owner: 5-door Sportback, 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P. The exact exhaust layout still needs checking on the car. |
 
 ## Reference Links
 

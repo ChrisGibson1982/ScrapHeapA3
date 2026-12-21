@@ -86,4 +86,4 @@ As the owner, I want to mark items Acquired as I buy them and add new ones as th
 | 6 | Budget? | Low. Choose the cheapest adequate option, but do not skimp on PPE. |
 | 7 | Is an air compressor needed? | Not essential. An aerosol cavity wax kit with a flexible probe works without one. |
 | 8 | Are materials included? | Yes, in a short section so there is one shopping list. Product examples stay in the plan for feature 001. |
-| 9 | Is a ratchet handle owned? | Not confirmed, so it is listed as Needed. The owner should say if he already has one. |
+| 9 | Is a ratchet owned? | Yes, confirmed by the owner: a 3/4 drive ratchet, plus a 1/2 drive torque wrench. Both are Acquired. Socket drive sizes are still to be checked. |

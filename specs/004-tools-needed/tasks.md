@@ -6,14 +6,15 @@
 ## Phase 1: Review (US1)
 
 - [ ] T001 [US1] Read through `tools.md` and change any item you already own to Acquired
-- [ ] T002 [US1] Say whether you already have a ratchet handle (E02), a Torx set (I06) and drill bits (R10)
+- [ ] T002 [US1] Say whether you already have a Torx set (I06) and drill bits (R10). Ratchet (E02) is confirmed: 3/4 drive
+- [ ] T020 [US1] Check the drive size of your sockets against the 3/4 drive ratchet and 1/2 drive torque wrench, and add a reducer or adaptor to `tools.md` if needed
 - [ ] T003 [US1] Decide between cordless (Makita 18V bare tool) and mains for the angle grinder (R04)
 
 ## Phase 2: Buy Now items (US2)
 
 - [ ] T004 [US2] Lifting and access: wheel chocks (L03), jack pad (L04), locking wheel bolt key (L05)
 - [ ] T005 [P] [US2] Inspection: work light (I01), inspection mirror (I02), tape measure and marker pen (I08), hose and stiff brush (I09), Torx set (I06)
-- [ ] T006 [P] [US2] Exhaust: combination spanner set (E05), ratchet handle (E02), extension bars and universal joint (E06), spray bottle (E10)
+- [ ] T006 [P] [US2] Exhaust: combination spanner set (E05), extension bars and universal joint (E06), spray bottle (E10)
 - [ ] T007 [P] [US2] Exhaust consumables: penetrating oil (M01), anti-seize compound (M02), masking tape, rags and wire wool (M13)
 - [ ] T008 [US2] Buy exhaust gaskets, and a flexi and fixings if needed (M03), only after the leak is found (feature 002, T005)
 - [ ] T009 [P] [US2] Optional: mechanic's creeper (L06)

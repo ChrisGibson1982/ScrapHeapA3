@@ -80,9 +80,9 @@ To update: edit the Status cell (for example `Acquired (2027-01-10)`), or tell C
 | ID | Tool | Status | When | Features | Notes |
 |----|------|--------|------|----------|-------|
 | E01 | Sockets (imperial and metric) | Acquired | Now | 002 | The A3 is metric. Exact sizes to be confirmed on the car. |
-| E02 | Ratchet handle | Needed | Now | 002 | A ratchet handle is not confirmed as owned yet. The breaker bar can loosen, but a ratchet is faster for tightening. |
+| E02 | Ratchet (3/4 drive) | Acquired | Now | 002 | Confirmed by the owner. A 3/4 drive ratchet is large for exhaust flange nuts, so check the drive size of the sockets. A 3/4 to 1/2 reducer may be needed (not added until confirmed). |
 | E03 | Breaker bar | Acquired | Now | 002 | Seized flange nuts. |
-| E04 | Torque wrench | Acquired | Now | 002 | Tighten flange nuts to spec. Torque values still to be looked up. |
+| E04 | Torque wrench (1/2 drive) | Acquired | Now | 002 | Tighten flange nuts to spec. Torque values still to be looked up. |
 | E05 | Combination spanner set (metric) | Needed | Now | 002 | |
 | E06 | Socket extension bars and universal joint | Needed | Now | 002 | Awkward flange nuts. |
 | E07 | Pry bars | Acquired | Now | 002 | Separating flanges and freeing rubber hangers. |

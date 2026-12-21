@@ -11,6 +11,7 @@ Parts, areas, videos and images to help identify things: [docs/reference.md](doc
 - `specs/001-underside-rust/`: the "Underside rust" feature (spec, plan, tasks)
 - `specs/002-exhaust-blow/`: the "Exhaust blow" feature (spec, plan, tasks)
 - `specs/003-monthly-underside-check/`: the monthly underside check (spec, plan, tasks)
+- `specs/004-tools-needed/`: the tools needed (spec, plan, tasks, and the master list in `tools.md`)
 - `logs/underside-checks/`: monthly check logs, starting from `TEMPLATE.md`
 - `photos/`: clean copies of photos (location metadata removed)
 - `images/`: `reference/` for diagrams, `annotated/` for marked-up photos
@@ -20,6 +21,7 @@ Parts, areas, videos and images to help identify things: [docs/reference.md](doc
 - **001 Underside rust**: seal and protect the rotted driver's side arch/sill area, inspect the full underside, and keep the car on the road for 3-5 years before any welding is needed.
 - **002 Exhaust blow**: find and fix the exhaust leak, most likely a failed flexi, reused gaskets or loose joints.
 - **003 Monthly underside check**: a repeatable monthly check of every side of the underside, with photos, ratings and escalation rules.
+- **004 Tools needed**: a master list of tools, PPE and materials, with what is already owned marked Acquired.
 
 ## Goal
 Keep the car on the road for the next 3-5 years. The owner cannot weld, so paid welding is a last resort; early detection and cheap DIY fixes come first. Bodywork waits for dry weather.

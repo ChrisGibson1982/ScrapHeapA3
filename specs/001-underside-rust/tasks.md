@@ -6,7 +6,7 @@
 ## Phase 1: Preparation
 
 - [ ] T001 Pick a dry, ideally 10C+ weather window for the repair; note it in `logs/maintenance.md`
-- [ ] T002 Buy PPE and tools: axle stands, wire cup brush / flap discs, rivet gun or self-tapping screws, caulking gun, cavity wax spray kit with flexible lance
+- [ ] T002 Buy PPE and tools: axle stands, wire cup brush / flap discs, rivet gun or self-tapping screws, caulking gun, cavity wax spray kit with flexible lance. The full list, with what is already owned, is in feature 004 (`specs/004-tools-needed/tools.md`)
 - [ ] T003 [P] Buy materials: rust converter, zinc-rich or epoxy primer, sheet steel or repair panel, panel adhesive, seam sealer, topcoat
 - [ ] T004 [P] Buy protection products: cavity wax and wax-based underbody coating (not bitumen underseal)
 - [ ] T005 Raise the car safely on axle stands with the wheel off the driver's side

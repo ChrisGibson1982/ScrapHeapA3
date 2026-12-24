@@ -13,6 +13,8 @@ The exhaust is blowing (leaking exhaust gas) somewhere in the system. Advice rec
 2. Old gaskets were reused when the exhaust was last worked on.
 3. Joints were not tightened properly.
 
+The MOT history backs up the flexi theory: the Nov 2025 and Nov 2026 MOTs both carried an advisory for a minor exhaust gas leak at the front exhaust flexi pipe (6.1.2 (a)). See [`docs/mot-history.md`](../../docs/mot-history.md).
+
 A practical tip from the owner's brother (a mechanic): look for black staining to find where it is blowing.
 
 The goal is to locate the leak, fix it with the correct parts, and confirm it no longer blows or fails the MOT.

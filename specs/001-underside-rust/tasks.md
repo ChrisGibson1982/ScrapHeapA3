@@ -47,7 +47,7 @@
 
 - [ ] T024 [US2] Probe the rear driver's side seams, box section and arch lip with a screwdriver and a torch. Photograph what goes soft or gives way. Annotated photos: `images/annotated/2026-12/`
 - [ ] T025 [US2] Identify the large bolts next to the rear damage (suspension or subframe mounting?) and measure how far the damage is from each. Anything within 30cm is in the MOT "prescribed area"
-- [ ] T026 [US2] Check the MOT history and next MOT due date on GOV.UK, and look for earlier corrosion advisories on the sill, subframe or arch
+- [x] T026 [US2] Check the MOT history and next MOT due date on GOV.UK, and look for earlier corrosion advisories on the sill, subframe or arch
 - [ ] T027 [US2] Get at least two quotes from a welder or body shop for: (a) front driver's sill end and arch, (b) rear driver's side box section and arch. Ask for a price for each area separately
 - [ ] T028 [US2] Before any garage puts the car on a lift, tell them about the rust at the driver's side sill points
 - [ ] T029 [US2] Decide between full repair, partial repair (worst area only) or another plan, once you have the quotes and know what the car is worth

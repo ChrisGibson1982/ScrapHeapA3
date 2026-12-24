@@ -1,0 +1,26 @@
+{
+  "source": "photos/2026-12_front-driver-sill-end_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-driver-sill-end_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1, "shape": "ellipse", "box": [995, 100, 1438, 520], "color": "red", "badge": [985, 115],
+      "label": "Large opening with daylight showing through. The metal in this corner has gone."
+    },
+    {
+      "n": 2, "shape": "ellipse", "box": [465, 420, 1172, 1018], "color": "red", "badge": [450, 430],
+      "label": "Dark pits and holes through the thick layers of underseal. Probe each one to see whether the metal behind it is still there."
+    },
+    {
+      "n": 3, "shape": "ellipse", "box": [33, 1084, 796, 1570], "color": "amber", "badge": [400, 1075],
+      "label": "Opening with rusty walls inside. Check the edges for thin or flaking metal."
+    },
+    {
+      "n": 4, "shape": "ellipse", "box": [1106, 465, 1504, 1825], "color": "amber", "badge": [1470, 520],
+      "label": "Mud and moss packed against the arch edge. It holds water against the metal, so clear it out when you probe the area."
+    },
+    {
+      "n": 5, "shape": "ellipse", "box": [0, 708, 144, 1294], "color": "amber", "badge": [170, 760],
+      "label": "Orange pad of a jack or stand, right beside the damage. Do not let it carry weight here."
+    }
+  ]
+}

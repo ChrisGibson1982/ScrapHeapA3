@@ -75,3 +75,8 @@ Video searches:
 - [Audi A3 8P sill rust](https://www.youtube.com/results?search_query=Audi+A3+8P+sill+rust)
 - [Audi A3 8P exhaust flexi replacement](https://www.youtube.com/results?search_query=Audi+A3+2.0+TFSI+exhaust+flexi+replacement)
 - [Audi A3 8P rear subframe rust](https://www.youtube.com/results?search_query=Audi+A3+8P+rear+subframe+rust)
+
+## Lifting
+
+- [Lift and stand points diagram](../images/reference/lift-points.png)
+- [Lifting and support guide](lifting-and-support.md)

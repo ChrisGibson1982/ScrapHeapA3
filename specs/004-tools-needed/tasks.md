@@ -36,6 +36,7 @@
 - [ ] T017 [US3] Add any new tool needed by a later feature to `tools.md`
 - [ ] T018 [US3] Each autumn, restock cavity wax and underbody coating, and replace worn consumables
 - [ ] T019 [P] [US3] Optional: inspection camera (I10) and two more axle stands (L07)
+- [ ] T021 Buy ramps, chocks, slotted rubber pads and hardwood blocks (L03, L04, L08, L09, L10). Ramps first, since the driver's side points should not be loaded for now
 
 ## Notes
 - More tasks will be added by the owner later.

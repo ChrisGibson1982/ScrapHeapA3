@@ -27,7 +27,7 @@
 - [ ] T011 [US1] Apply rust converter to remaining surface rust and leave to cure per product instructions
 - [ ] T012 [US1] Prime cleaned metal with zinc-rich or epoxy primer
 - [ ] T013 [US1] Cut and shape a steel patch (or fit a repair panel) to overlap the hole onto sound metal
-- [ ] T014 [US1] Bond the patch with panel adhesive and fix with rivets or self-tapping screws
+- [ ] T014 [US1] Bond the patch with panel adhesive and fix with rivets or self-tapping screws. **Non-structural panels only** (for example the outer arch skin well away from any mounting point). Do not use on sills, box sections or anywhere within 30cm of a mounting; see T024-T029.
 - [ ] T015 [US1] Seal patch edges and seams with seam sealer
 - [ ] T016 [US1] Topcoat the repair and take after photos
 
@@ -42,6 +42,15 @@
 
 - [ ] T021 [US4] After each winter: wash out arches and sills, inspect the repair, and top up cavity wax
 - [ ] T022 [US4] Review MOT advisories and decide whether a welded repair should be scheduled
+
+## Phase 6: Structural damage found 24 Dec 2026 (see spec update)
+
+- [ ] T024 [US2] Probe the rear driver's side seams, box section and arch lip with a screwdriver and a torch. Photograph what goes soft or gives way. Annotated photos: `images/annotated/2026-12/`
+- [ ] T025 [US2] Identify the large bolts next to the rear damage (suspension or subframe mounting?) and measure how far the damage is from each. Anything within 30cm is in the MOT "prescribed area"
+- [ ] T026 [US2] Check the MOT history and next MOT due date on GOV.UK, and look for earlier corrosion advisories on the sill, subframe or arch
+- [ ] T027 [US2] Get at least two quotes from a welder or body shop for: (a) front driver's sill end and arch, (b) rear driver's side box section and arch. Ask for a price for each area separately
+- [ ] T028 [US2] Before any garage puts the car on a lift, tell them about the rust at the driver's side sill points
+- [ ] T029 [US2] Decide between full repair, partial repair (worst area only) or another plan, once you have the quotes and know what the car is worth
 
 ## Notes
 - More tasks will be added by the owner later.

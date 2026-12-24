@@ -36,6 +36,9 @@ To update: edit the Status cell (for example `Acquired (2027-01-10)`), or tell C
 | L04 | Jack pad (slotted rubber) for the sill jacking points | Needed | Now | 003 | Protects the sill seam. Check which pad fits the 8P sill jacking points; see `docs/reference.md`. |
 | L05 | Locking wheel bolt key (if the car has locking bolts) | Needed | Now | 001, 003 | Needed to take the front wheel off and look behind the arch liner. May already be in the car. |
 | L06 | Mechanic's creeper | Needed | Now | 003 | Easier, cleaner monthly checks. |
+| L08 | Slotted rubber pads (for the stands) | Needed | Now | 003 | Protects the sill pinch weld. Match to the 8P pinch weld. |
+| L09 | Hardwood blocks (for the jack head) | Needed | Now | 003 | Spreads load on the subframe. |
+| L10 | Drive-on ramps (rated for the car) with chocks | Needed | Now | 003 | Lets you inspect without loading the body. Check the rating against the car's weight. |
 | L07 | Two more axle stands (4 in total) | Needed | Later | 003 | Optional. Lets you support front and rear together for a full underside look. |
 
 ## Inspection

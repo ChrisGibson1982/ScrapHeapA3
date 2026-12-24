@@ -38,6 +38,8 @@
 - [ ] T019 Link the annotated images in that month's log
 - [x] T020 Confirm whether the known hole is on the front (area 3) or rear (area 4) driver's side arch. Confirmed: front driver's side arch (area 3); December photo files relabelled
 - [ ] T021 Take close-ups of each sill drain hole and the exhaust flexi and joints for the annotated set (supports feature 002)
+- [ ] T022 Take photos of the front and rear underside with the car on drive-on ramps so the real jack and stand points can be marked (see `docs/lifting-and-support.md`)
+- [ ] T023 Take passenger side photos of the same areas for comparison (sills, arches, sill ends)
 
 ## Notes
 - More tasks will be added by the owner later.

@@ -25,3 +25,7 @@ Parts, areas, videos and images to help identify things: [docs/reference.md](doc
 
 ## Goal
 Keep the car on the road for the next 3-5 years. The owner cannot weld, so paid welding is a last resort; early detection and cheap DIY fixes come first. Bodywork waits for dry weather.
+
+## Update 24 Dec 2026
+
+Photos of the driver's side show structural-looking rust at the front sill end and the rear box section. The MOT manual does not accept glued or riveted patches on load-bearing metal, so a welding quote is now part of the plan (feature 001, Phase 6). See [`docs/lifting-and-support.md`](docs/lifting-and-support.md) for where not to put a jack or stand in the meantime.

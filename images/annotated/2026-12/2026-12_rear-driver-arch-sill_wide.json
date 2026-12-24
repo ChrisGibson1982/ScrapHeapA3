@@ -1,0 +1,18 @@
+{
+  "source": "photos/2026-12_rear-driver-arch-sill_wide.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-driver-arch-sill_wide_annotated.jpg",
+  "items": [
+    {
+      "n": 1, "shape": "ellipse", "box": [277, 0, 1659, 332], "color": "red", "badge": [332, 365],
+      "label": "Arch lip and seam flaking in layers, with orange rust showing."
+    },
+    {
+      "n": 2, "shape": "ellipse", "box": [940, 774, 1825, 1029], "color": "amber", "badge": [951, 1040],
+      "label": "Gap along the lower edge of this pressed plate. Check whether the seam is opening or the plate is loose."
+    },
+    {
+      "n": 3, "shape": "ellipse", "box": [1217, 653, 1338, 774], "color": "amber", "badge": [1371, 664],
+      "label": "Small hole or pit. Is it a drain hole or rust through?"
+    }
+  ]
+}

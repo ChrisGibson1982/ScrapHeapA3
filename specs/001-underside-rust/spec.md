@@ -104,6 +104,16 @@ The following were answered using best judgement and should be reviewed:
 | 10 | Vehicle? | 2006 A3 Sportback (5-door) 2.0 TFSI (BWA), RHD, 6-speed DSG, believed 8P (8PA); confirm via the VIN (7th and 8th characters `8P`). |
 | 11 | Which arch is the hole on? | The front driver's side arch (area 3 on the checklist), confirmed by the owner. See the annotated photo in [docs/annotating-photos.md](../../docs/annotating-photos.md). |
 
+## Update 24 Dec 2026: damage is wider and looks structural
+
+Photos of the driver's side front and rear (annotated in `images/annotated/2026-12/`) show more than a hole in the arch:
+- **Front:** a large opening with daylight showing at the sill end, pits and holes through the underseal, and a delaminating sill seam at the jacking point area.
+- **Rear:** split and delaminating seams, a cracked box section and flaking metal next to a large bolt.
+
+The MOT manual (gov.uk, Appendix A) fails corrosion in the prescribed area (load-bearing structure within 30cm of a mounting) if it has caused a hole, does not feel firm, or gives way under a finger, thumb or tool. It also says adhesive bonding, fibre reinforcement, body filler, brazing and soldering are **not acceptable repairs on load-bearing members**, and that patches must be continuously seam welded. Adhesive and rivet patches (FR-003) are only suitable for non-structural skin panels. My earlier chat advice that they were a durable route for this kind of damage was wrong.
+
+Consequence: the 3-5 year goal without welding is unlikely for these areas. A screwdriver probe will decide how bad each one is, and a welding quote is now part of the plan (Phase 6 in `tasks.md`). Cavity wax, clearing mud and moss, and keeping water out still help slow things down in the meantime.
+
 ## Reference Links
 
 Full list in [docs/reference.md](../../docs/reference.md). The most useful for this feature:

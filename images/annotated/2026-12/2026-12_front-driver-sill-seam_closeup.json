@@ -1,0 +1,22 @@
+{
+  "source": "photos/2026-12_front-driver-sill-seam_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-driver-sill-seam_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1, "shape": "ellipse", "box": [0, 500, 1400, 740], "color": "red", "badge": [60, 470],
+      "label": "The sill seam is delaminating. Layers of rust are separating and the gap is open along its length. This is the sill jacking point area (S2 on the lift diagram)."
+    },
+    {
+      "n": 2, "shape": "ellipse", "box": [470, 200, 740, 450], "color": "amber", "badge": [450, 190],
+      "label": "Rusty plug with a hole through the centre and cracked underseal around it. Probe it."
+    },
+    {
+      "n": 3, "shape": "ellipse", "box": [1000, 1000, 1420, 1400], "color": "amber", "badge": [980, 1000],
+      "label": "Bolt in a boss with cracked underseal and rust showing. Probe around it."
+    },
+    {
+      "n": 4, "shape": "ellipse", "box": [1385, 290, 1659, 830], "color": "amber", "badge": [1330, 280],
+      "label": "Orange pad, I think a jack or stand head, touching the sill right next to this damage. Do not carry weight here."
+    }
+  ]
+}

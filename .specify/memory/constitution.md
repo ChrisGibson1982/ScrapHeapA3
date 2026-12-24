@@ -17,7 +17,7 @@ Never fill, seal or paint over rust that has not been cleaned back to sound meta
 - Use wax-based or cavity-wax protection in preference to bitumen underseal.
 - No expanding foam.
 - No body filler or fibreglass as a structural repair.
-- Use panel adhesive plus mechanical fixing for non-welded patches.
+- Non-welded patches (panel adhesive plus mechanical fixing) are for non-structural skin panels only. On load-bearing members and anything within 30cm of a mounting point, the MOT manual does not accept bonded, riveted, filled or brazed repairs; patches there must be continuously seam welded. Those areas need a paid welder (see feature 001).
 
 ### V. Document Everything
 Take before, during and after photos for every task. Record products used, dates and weather. This makes future welding or MOT conversations easier.

@@ -1,0 +1,26 @@
+{
+  "source": "photos/2026-12_rear-driver-rail-split_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-driver-rail-split_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1, "shape": "ellipse", "box": [708, 354, 1239, 1504], "color": "red", "badge": [730, 354],
+      "label": "Long cracks run down this box section. The metal is splitting along its length, which looks structural."
+    },
+    {
+      "n": 2, "shape": "ellipse", "box": [1250, 619, 1570, 1217], "color": "red", "badge": [1593, 619],
+      "label": "Outer skin peeling away at the seam, with rust coming through."
+    },
+    {
+      "n": 3, "shape": "ellipse", "box": [520, 442, 874, 796], "color": "amber", "badge": [520, 442],
+      "label": "Large bolt next to the damage. Probably a suspension or trailing arm mounting. Confirm what it is, because the MOT checks structure within 30cm of it."
+    },
+    {
+      "n": 4, "shape": "ellipse", "box": [719, 100, 1272, 376], "color": "amber", "badge": [1294, 122],
+      "label": "Dark cavity at the top where the seam has opened. Torch it for perforation."
+    },
+    {
+      "n": 5, "shape": "ellipse", "box": [1548, 332, 2157, 1272], "color": "amber", "badge": [1880, 332],
+      "label": "Rust staining under thick underseal. Probe it, because rust is often worse underneath."
+    }
+  ]
+}

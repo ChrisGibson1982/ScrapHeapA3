@@ -1,0 +1,26 @@
+{
+  "source": "photos/2026-12_rear-driver-arch-seam_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-driver-arch-seam_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1, "shape": "ellipse", "box": [155, 133, 841, 796], "color": "red", "badge": [188, 166],
+      "label": "The seam has split and the metal is flaking off in layers (rust swelling between the panels). Probe it with a screwdriver to see how far it goes."
+    },
+    {
+      "n": 2, "shape": "ellipse", "box": [166, 719, 774, 1084], "color": "red", "badge": [155, 752],
+      "label": "Crumbling corner of the box section. Check whether the metal is perforated or thin behind the underseal."
+    },
+    {
+      "n": 3, "shape": "ellipse", "box": [575, 1084, 874, 1360], "color": "amber", "badge": [553, 1117],
+      "label": "Open dark gap into the box section. Shine a torch in and look for holes and loose rust flakes."
+    },
+    {
+      "n": 4, "shape": "ellipse", "box": [885, 1051, 1228, 1371], "color": "amber", "badge": [1250, 1062],
+      "label": "Large bolt in a dished boss, close to the damage. If this is a suspension or subframe mounting, the MOT 30cm rule applies. Confirm what it is."
+    },
+    {
+      "n": 5, "shape": "ellipse", "box": [1084, 288, 1637, 951], "color": "amber", "badge": [1106, 277],
+      "label": "Cracks along the raised seam on this side. Check how far they run."
+    }
+  ]
+}

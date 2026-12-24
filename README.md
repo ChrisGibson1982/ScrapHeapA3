@@ -11,6 +11,7 @@ Parts, areas, videos and images to help identify things: [docs/reference.md](doc
 - `specs/001-underside-rust/`: the "Underside rust" feature (spec, plan, tasks)
 - `specs/002-exhaust-blow/`: the "Exhaust blow" feature (spec, plan, tasks)
 - `specs/003-monthly-underside-check/`: the monthly underside check (spec, plan, tasks)
+- `specs/005-dec-2026-photo-repairs/`: area-by-area repair and maintenance tasks from the December 2026 photos
 - `specs/004-tools-needed/`: the tools needed (spec, plan, tasks, and the master list in `tools.md`)
 - `logs/underside-checks/`: monthly check logs, starting from `TEMPLATE.md`
 - `photos/`: clean copies of photos (location metadata removed)

@@ -29,6 +29,7 @@
 - [ ] T013 [US3] Start the engine and check for blow, soot or leaks at the repaired joints
 - [ ] T014 [US3] After a short drive and a heat cycle, recheck fixings and joints once cool
 - [ ] T015 [US3] Log parts used, date and photos in `logs/exhaust.md`
+- [ ] T016 [US1] Rear passenger silencer has a crack along its top seam (photo `photos/2026-12_rear-passenger-exhaust-silencer_closeup.jpg`). Check for black staining there and decide whether the silencer needs replacing
 
 ## Notes
 - More tasks will be added by the owner later.

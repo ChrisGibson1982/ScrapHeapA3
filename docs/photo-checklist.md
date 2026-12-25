@@ -9,6 +9,8 @@ Send each one with the area name or number. A good shot is lit from the side wit
 - [ ] **Front arch liners removed**, driver's and passenger's, showing what is behind (feature 001 T023)
 - [ ] **Rear driver's side from inside the arch**, looking up at the box section
 
+- [ ] **The rear axle from behind**, with the car on ramps, showing whether it is a single torsion beam or a subframe with several arms (needed to settle the rear jack point)
+
 ## When you probe
 - [ ] Before and after shots of each Soft or Holed area, with the screwdriver in frame for scale (feature 005 T004-T010)
 - [ ] The fibre sill covers and rear underfloor panel, edge shots, and anything behind them (feature 005 T010)

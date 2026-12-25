@@ -6,10 +6,10 @@
 ## Phase 1: Diagnose (US1)
 
 - [ ] T001 [US1] With the engine cold, start the car and listen to locate where the blow is coming from; note whether it changes with revs
-- [ ] T002 [US1] Raise the car safely on axle stands once the exhaust is cold
+- [ ] T002 [US1] Get under the front of the car safely once the exhaust is cold (drive-on ramps and chocks; see `docs/ramps.md`)
 - [ ] T003 [US1] Inspect the flexi for splits, collapsed braiding, rust or damage; photograph it
 - [ ] T004 [US1] Inspect each flanged joint and clamp for black staining (the owner's mechanic brother's tip for finding a blow), loose fixings and reused-looking gaskets. Black staining can also be oil or road grime, so wipe it clean, drive a short way, and see where it returns
-- [ ] T005 [US1] Record the leak location and findings in `logs/exhaust.md`
+- [ ] T005 [US1] Follow `docs/exhaust-leak-test.md`, then record the leak location and findings in `logs/exhaust.md`
 
 ## Phase 2: Parts
 

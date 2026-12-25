@@ -9,7 +9,7 @@
 - [ ] T002 Buy PPE and tools: axle stands, wire cup brush / flap discs, rivet gun or self-tapping screws, caulking gun, cavity wax spray kit with flexible lance. The full list, with what is already owned, is in feature 004 (`specs/004-tools-needed/tools.md`)
 - [ ] T003 [P] Buy materials: rust converter, zinc-rich or epoxy primer, sheet steel or repair panel, panel adhesive, seam sealer, topcoat
 - [ ] T004 [P] Buy protection products: cavity wax and wax-based underbody coating (not bitumen underseal)
-- [ ] T005 Raise the car safely on axle stands with the wheel off the driver's side
+- [ ] T005 Raise the car safely on axle stands with the wheel off the driver's side. **Superseded 25 Dec 2026:** the December photos show damage beside the driver's side sill points, so use ramps and chocks and do not load those points; see `docs/lifting-and-support.md`
 
 ## Phase 2: Inspection (US2)
 

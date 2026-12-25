@@ -26,7 +26,7 @@
 |---|---|---|
 | Sill jacking points (S) | High | Audi's lift points, shown in 8P guides |
 | Front subframe jack point (J1, J2) | Medium | Owners on forums use the subframe behind the engine, but reports differ |
-| Rear jack point (J3, J4) | Low | No verified official central point. Some owners use the rear subframe or crossmember, others the trailing arm mount |
+| Rear jack point (J3, J4) | Low. Autodoc says a torsion beam is lifted centrally, forum posts mention a subframe, and I could not settle which your car has | No verified official central point. Some owners use the rear subframe or crossmember, others the trailing arm mount |
 | Where stands can go if the sills are bad | Low | Owners disagree. Some say there is nowhere safe except the subframes with wood or rubber |
 
 Conflicting advice I found:
@@ -47,6 +47,16 @@ A 2011 A3 owner's manual (the 8P facelift era; the [page is on ManualsLib](https
 - Where to put axle stands is not covered. Posts on 8V forums put them under the subframe mounts at the front and on the OE rubber pads just inside the rear sill, but that is a different car. Do not assume it applies to an 8P.
 
 If in doubt, a garage with a lift that takes the car by the sill points is the one method the manual supports.
+
+## More detail from Autodoc (added 25 Dec 2026)
+
+The [Autodoc A3 jacking points guide](https://www.autodoc.co.uk/info/audi-a3-jacking-points) covers the 8P and 8V. For the 8P it says:
+
+- Four sill points, marked by a small **triangular arrow or notch** on the underside of the sill. They sit about **15 cm behind the front wheel arch** and about **25 cm in front of the rear wheel arch**. Check the arrows on your car before you rely on these distances.
+- It names the OE jack adaptors **8N0 803 855** and **8N0 804 583**, or a Powerflex insert, and warns that a bare trolley jack can crush the plastic sill covers and damage the metal under them.
+- It says some 8P variants lack the plastic inserts at the front points, which lets exposed metal corrode, and that the **rear points are prone to corrosion**. That matches the rust in your rear photos.
+- It says to lift at the sills first, then put stands at the subframe mounting points and suspension arm brackets. It does not give a trolley jack point on the subframe, so the J markers on the diagram are still unconfirmed.
+- It says most 8P variants have a **torsion beam rear axle** that "allows central rear axle lifting", but gives no procedure. I could not confirm this. Some forum posts mention a rear subframe or crossmember instead. **Please photograph the rear axle from behind** (see `docs/photo-checklist.md`) so we can settle it before anyone lifts at the rear centre.
 
 ## Interim safety
 

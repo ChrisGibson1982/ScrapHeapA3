@@ -11,7 +11,7 @@
 
 ## Phase 2: Baseline, December 2026 (US1)
 
-- [ ] T004 [US1] Support the car safely on axle stands on level ground
+- [ ] T004 [US1] Support the car safely on level ground (drive-on ramps and chocks for now; see `docs/lifting-and-support.md` before using stands on any driver's side point)
 - [ ] T005 [US1] Photograph and rate each area in the checklist, driver's side first, then rear, passenger side and front, then the centre floor
 - [ ] T006 [US1] Mark any area that could not be seen as "Not seen" and note what is needed to see it
 - [ ] T007 [US1] Save the baseline as `logs/underside-checks/2026-12.md`

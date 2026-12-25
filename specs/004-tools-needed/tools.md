@@ -32,14 +32,14 @@ To update: edit the Status cell (for example `Acquired (2027-01-10)`), or tell C
 |----|------|--------|------|----------|-------|
 | L01 | 2-ton trolley jack | Acquired | Now | 001, 002, 003 | |
 | L02 | 2-ton axle stands (pair) | Acquired | Now | 001, 002, 003 | Never work under the car on the jack alone. Park on level, firm ground. |
-| L03 | Wheel chocks | Needed | Now | 001, 002, 003 | |
-| L04 | Jack pad (slotted rubber) for the sill jacking points | Needed | Now | 003 | Protects the sill seam. Check which pad fits the 8P sill jacking points; see `docs/reference.md`. |
+| L03 | Wheel chocks | Needed | Now | 001, 002, 003 | Example: [Sealey WC16 heavy-duty rubber chocks, pair](https://www.sealey.co.uk/jacking-lifting/car-ramps-chocks/wheel-chocks/), £31.14 inc VAT (on the Sealey chocks page). |
+| L04 | Jack pad (slotted rubber) for the sill jacking points | Needed | Now | 003 | Protects the sill seam. Autodoc names OE adaptors 8N0 803 855 and 8N0 804 583 for the 8P. Cheaper option: [Sealey JP20 slotted pinch weld pad](https://www.rapidonline.com/sealey-jp20-slotted-pinch-weld-jacking-pad-universal-94-6008), about £5.81 ex VAT (£4.35 each for 2+), 76 mm wide, 10 mm slot, "max 10 mm" pinch weld. Measure your pinch weld before buying; I could not confirm the 8P figure. |
 | L05 | Locking wheel bolt key (if the car has locking bolts) | Needed | Now | 001, 003 | Needed to take the front wheel off and look behind the arch liner. May already be in the car. |
 | L06 | Mechanic's creeper | Needed | Now | 003 | Easier, cleaner monthly checks. |
 | L08 | Slotted rubber pads (for the stands) | Needed | Now | 003 | Protects the sill pinch weld. Match to the 8P pinch weld. |
 | L09 | Hardwood blocks (for the jack head) | Needed | Now | 003 | Spreads load on the subframe. |
 | L10 | Drive-on ramps (rated for the car) with chocks | Needed | Now | 003 | Lets you inspect without loading the body. Needs a max tyre width of at least 205 mm (225 mm if on 17s) and a 2 tonne pair rating. See `docs/ramps.md`; the Draper 2 Tonne Wide ramps at about £84 are the cheapest set found that fit. [Draper 2 Tonne Wide Car Ramps (ITS)](https://its.co.uk/pd/draper-2-tonne-wide-car-ramps-pack-of-2-_dra20232.htm), £83.99 inc VAT, 225 mm max tyre, 265 mm high. Check stock first. |
-| L07 | Two more axle stands (4 in total) | Needed | Later | 003 | Optional. Lets you support front and rear together for a full underside look. |
+| L07 | Two more axle stands (4 in total) | Needed | Later | 003 | Optional. You already own a pair of 2-ton stands (L02), which are enough for now. If you do buy more: a [Honest John guide](https://kit.honestjohn.co.uk/top-tens/top-10-axle-stands/) ranks 3-tonne stands and prefers a ratchet plus locking pin, with rubber-pad saddles for sills; it lists the Draper 30881 3 t pair at £34.56. The [Halfords 3 Tonne Axle Stands](https://www.halfords.com/tools/garage-workshop/axle-stands-trolley-jacks/halfords-3-tonne-axle-stands-657123.html?tabFocus=true) are £30, but the page says both 3 tonne and 1 tonne capacity, so check the label first. The Sealey ratchet pair I found is no longer available. |
 
 ## Inspection
 
@@ -102,15 +102,15 @@ All Needed. Product examples are in `specs/001-underside-rust/plan.md`. Parts th
 | M01 | Penetrating oil | Needed | Now | 002 | Spray fixings the day before. |
 | M02 | Anti-seize compound | Needed | Now | 002 | Threads of exhaust fixings, not gasket faces. |
 | M03 | New exhaust gaskets, plus a flexi and new nuts, bolts or studs if needed | Needed | Now | 002 | Buy after the leak is located (feature 002, T001 to T005). Never reuse old gaskets. |
-| M04 | Rust converter or phosphoric acid treatment | Needed | Dry | 001 | |
+| M04 | Rust converter or phosphoric acid treatment | Needed | Dry | 001 | [Bilt Hamber Hydrate 80](https://bilthamber.com/product/hydrate-80/): £19.95 for 500 ml, £34.95 for 1 L on the maker's page. The page does not give application steps; read the Quick Guide or the product sheet before use. |
 | M05 | Zinc-rich or epoxy primer | Needed | Dry | 001 | |
 | M06 | Sheet steel or pre-shaped repair panel | Needed | Dry | 001 | Size and shape after the area is cleaned back. |
 | M07 | Panel adhesive | Needed | Dry | 001 | |
 | M08 | Pop rivets or self-tapping screws | Needed | Dry | 001 | |
-| M09 | Seam sealer | Needed | Dry | 001 | |
+| M09 | Seam sealer | Needed | Dry | 001 | Example: [Tetrosyl cartridge car body seam sealer, 310 ml](https://www.diy.com/departments/tetrosyl-cartridge-car-body-seam-sealer-sealant-synthetic-rubber-based-310ml/5010372833200_BQ.prd), £13.99 at B&Q. Paintable once cured, about 2 hours to dry at 20 C, uses a caulking gun. The 3M brushable sealer I found is for industrial use only, so I left it out. |
 | M10 | Topcoat paint | Needed | Dry | 001 | Match the underside or arch colour. |
 | M11 | Cavity wax | Needed | Dry | 001 | Wax into the sills through drain and access holes. Example: [Bilt Hamber Dynax S50](https://www.bilthamber.com/dynax-s50), comes with an extension straw. Other brands: see the [Jenolite guide](https://www.jenolite.com/blogs/rust-corrosion/best-wax-oil-spray). |
 | M12 | Wax-based underbody coating | Needed | Dry | 001 | Rather than bitumen underseal. Example: Dynax UB (underbody wax). I have no verified link for it; the [Jenolite guide](https://www.jenolite.com/blogs/rust-corrosion/best-underbody-coating) compares options. |
-| M14 | Cavity wax spray wand (flexible extension lance) | Needed | Dry | 001, 005 | Reaches inside sills and box sections. Some wax cans come with one; check before buying a separate one. |
+| M14 | Cavity wax spray wand (flexible extension lance) | Needed | Dry | 001, 005 | Reaches inside sills and box sections. Some wax cans come with one (Dynax S50 comes with an extension straw); check before buying a separate one. Do not buy the Sealey SG19 probe gun (about £84 inc VAT) unless you get a compressor, because it is air operated. The 3M wand kit is for industrial use only and has no UK price. |
 | M15 | Replacement rubber body plugs (bungs) | Needed | Dry | 005 | Buy after identifying the hole size and a VIN lookup; see `docs/shopping-list.md`. |
 | M13 | Masking tape, rags, wire wool, plastic sheet, cardboard (for patch templates) | Needed | Now | 001, 002 | |

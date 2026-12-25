@@ -35,7 +35,10 @@ MOT history: [`docs/mot-history.md`](docs/mot-history.md). Next MOT expires 24 N
 
 ## Guides
 
+- [Do this next](docs/next-steps.md): the ordered to-do list
 - [Probe guide](docs/probe-guide.md): how to test each area
+- [Monthly routine](docs/monthly-routine.md)
+- [Exhaust leak test plan](docs/exhaust-leak-test.md)
 - [Repair priorities and costs](docs/repair-priorities.md)
 - [Shopping list](docs/shopping-list.md)
 - [Ramps: options and prices](docs/ramps.md)

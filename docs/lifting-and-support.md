@@ -38,6 +38,16 @@ Conflicting advice I found:
 
 Stands under the subframe load the body-side mounting pockets. If those are rotten, they can fail. Garage lifts also take the car by the sill points. Drive-on ramps load the tyres and bypass the body, so they are the safest way to inspect for now.
 
+## What the owner's manual says (added 25 Dec 2026)
+
+A 2011 A3 owner's manual (the 8P facelift era; the [page is on ManualsLib](https://www.manualslib.com/manual/3316087/Audi-A3-2011.html?page=294)) says to lift **only at the lift points shown in its figures, with a rubber pad between the jack or hoist and the lift point**. It warns never to lift from the engine oil pan, the gearbox housing, the front or rear axle, or the "body side members". The page does not describe the positions in text, only in figures I could not see, and it does not use the word "sill". So:
+
+- The sill pinch-weld lift points are the documented ones, and a rubber pad is required.
+- It does **not** give a trolley jack point on the subframe. The J markers on the diagram stay community-sourced and unconfirmed.
+- Where to put axle stands is not covered. Posts on 8V forums put them under the subframe mounts at the front and on the OE rubber pads just inside the rear sill, but that is a different car. Do not assume it applies to an 8P.
+
+If in doubt, a garage with a lift that takes the car by the sill points is the one method the manual supports.
+
 ## Interim safety
 
 1. Do not load driver's side points until you have probed them and decided what is sound.

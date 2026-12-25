@@ -111,4 +111,6 @@ All Needed. Product examples are in `specs/001-underside-rust/plan.md`. Parts th
 | M10 | Topcoat paint | Needed | Dry | 001 | Match the underside or arch colour. |
 | M11 | Cavity wax | Needed | Dry | 001 | Wax into the sills through drain and access holes. |
 | M12 | Wax-based underbody coating | Needed | Dry | 001 | Rather than bitumen underseal. |
+| M14 | Cavity wax spray wand (flexible extension lance) | Needed | Dry | 001, 005 | Reaches inside sills and box sections. Some wax cans come with one; check before buying a separate one. |
+| M15 | Replacement rubber body plugs (bungs) | Needed | Dry | 005 | Buy after identifying the hole size and a VIN lookup; see `docs/shopping-list.md`. |
 | M13 | Masking tape, rags, wire wool, plastic sheet, cardboard (for patch templates) | Needed | Now | 001, 002 | |

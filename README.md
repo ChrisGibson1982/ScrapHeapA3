@@ -32,3 +32,15 @@ Keep the car on the road for the next 3-5 years. The owner cannot weld, so paid 
 Photos of the driver's side show structural-looking rust at the front sill end and the rear box section. The MOT manual does not accept glued or riveted patches on load-bearing metal, so a welding quote is now part of the plan (feature 001, Phase 6). See [`docs/lifting-and-support.md`](docs/lifting-and-support.md) for where not to put a jack or stand in the meantime.
 
 MOT history: [`docs/mot-history.md`](docs/mot-history.md). Next MOT expires 24 Nov 2027.
+
+## Guides
+
+- [Probe guide](docs/probe-guide.md): how to test each area
+- [Repair priorities and costs](docs/repair-priorities.md)
+- [Shopping list](docs/shopping-list.md)
+- [Wear points at 194k miles](docs/wear-points.md)
+- [Photo checklist](docs/photo-checklist.md)
+- [Summary for helpers](docs/summary.md)
+- [Exhaust parts notes](docs/exhaust-parts.md)
+- [Lifting and support](docs/lifting-and-support.md)
+- [MOT history](docs/mot-history.md)

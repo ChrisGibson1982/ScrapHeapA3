@@ -39,8 +39,8 @@ Tool list: [`specs/004-tools-needed/tools.md`](../004-tools-needed/tools.md). Ph
 
 ## Phase 5: Structural areas (US3)
 
-- [ ] T022 [US3] Get at least two welder or body shop quotes, priced per area: front driver's sill end and arch; rear driver's box section and arch; and, if it fails probing, the rear passenger rail end and front passenger sill seam
-- [ ] T023 [US3] Ask each quote to state whether the repair will be continuously seam welded and to MOT standard
+- [ ] T022 [US3] Ask a welder or body shop to look at the car and quote. Ask them to price each area separately, and to confirm structural repairs are continuously seam welded to MOT standard. Cost expectations are in `docs/repair-priorities.md`
+- [x] T023 [US3] Removed: the owner will ask the welder to look at the car and quote, so no written request is needed
 - [x] T024 [US3] Check MOT history and the next MOT due date on GOV.UK (done 24 Dec 2026; see `docs/mot-history.md`). Next MOT expires 24 Nov 2027, so aim to have the structural areas decided and fixed before then
 - [ ] T025 [US3] Decide: full repair, partial repair (worst area first) or another plan, once quotes and the car's value are known
 - [ ] T026 [US3] Until then, clear the packed dirt (T012), keep the arch edge clean and wax what you can reach

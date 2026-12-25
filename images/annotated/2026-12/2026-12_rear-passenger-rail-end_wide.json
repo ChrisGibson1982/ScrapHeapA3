@@ -1,0 +1,54 @@
+{
+  "source": "photos/2026-12_rear-passenger-rail-end_wide.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-passenger-rail-end_wide_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        708,
+        1681,
+        1040,
+        1947
+      ],
+      "color": "red",
+      "badge": [
+        664,
+        1659
+      ],
+      "label": "The seam is split open at the end of the rail, with folded layers showing. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        597,
+        100,
+        995,
+        365
+      ],
+      "color": "amber",
+      "badge": [
+        575,
+        88
+      ],
+      "label": "Crack running along the seam near the top. Check whether it runs further."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        752,
+        1991,
+        1183,
+        2212
+      ],
+      "color": "amber",
+      "badge": [
+        730,
+        1980
+      ],
+      "label": "Orange jack head right at the split seam. It held, but the seam is open here. Use the subframe or ramps instead."
+    }
+  ]
+}

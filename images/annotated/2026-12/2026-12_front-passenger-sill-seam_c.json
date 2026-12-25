@@ -1,0 +1,70 @@
+{
+  "source": "photos/2026-12_front-passenger-sill-seam_c.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-passenger-sill-seam_c_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        520,
+        0,
+        752,
+        1792
+      ],
+      "color": "red",
+      "badge": [
+        498,
+        33
+      ],
+      "label": "Open seam with frayed material showing. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        973,
+        487,
+        1338,
+        907
+      ],
+      "color": "amber",
+      "badge": [
+        940,
+        476
+      ],
+      "label": "Cracked bung. Replace it."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        0,
+        863,
+        597,
+        1770
+      ],
+      "color": "amber",
+      "badge": [
+        33,
+        852
+      ],
+      "label": "Coating lifting and cracked at the sill end. Probe it."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        984,
+        962,
+        1095,
+        1062
+      ],
+      "color": "amber",
+      "badge": [
+        951,
+        951
+      ],
+      "label": "Hole with debris. Check it."
+    }
+  ]
+}

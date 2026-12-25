@@ -1,0 +1,54 @@
+{
+  "source": "photos/2026-12_rear-passenger-arch-rail_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-passenger-arch-rail_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        973,
+        874,
+        1117,
+        1250
+      ],
+      "color": "red",
+      "badge": [
+        951,
+        863
+      ],
+      "label": "A split, peeling corner on the member next to the large bolt. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        752,
+        1217,
+        940,
+        1902
+      ],
+      "color": "red",
+      "badge": [
+        719,
+        1206
+      ],
+      "label": "Black open gap where the plate meets the rail. Probe and check how far it runs."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        1239,
+        1582,
+        1383,
+        1692
+      ],
+      "color": "amber",
+      "badge": [
+        1206,
+        1571
+      ],
+      "label": "Hole with a screw in it. Check the metal round it is firm."
+    }
+  ]
+}

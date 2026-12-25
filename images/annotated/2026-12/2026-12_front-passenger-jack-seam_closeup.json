@@ -1,0 +1,54 @@
+{
+  "source": "photos/2026-12_front-passenger-jack-seam_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-passenger-jack-seam_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        619,
+        841,
+        995,
+        1228
+      ],
+      "color": "red",
+      "badge": [
+        597,
+        818
+      ],
+      "label": "Pinch weld layers are folded and splayed apart here. Probe it before putting weight on it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        708,
+        520,
+        1349,
+        664
+      ],
+      "color": "red",
+      "badge": [
+        686,
+        498
+      ],
+      "label": "Open gap along the seam above the fold. Probe and clean it."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        619,
+        1183,
+        1283,
+        1659
+      ],
+      "color": "amber",
+      "badge": [
+        597,
+        1172
+      ],
+      "label": "Orange jack head against the folded layers. It held, but this is a weak spot."
+    }
+  ]
+}

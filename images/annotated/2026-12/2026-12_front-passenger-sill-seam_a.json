@@ -1,0 +1,70 @@
+{
+  "source": "photos/2026-12_front-passenger-sill-seam_a.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-passenger-sill-seam_a_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        465,
+        0,
+        951,
+        553
+      ],
+      "color": "amber",
+      "badge": [
+        442,
+        44
+      ],
+      "label": "Exposed rusty area at the top where the coating has gone. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        619,
+        1051,
+        841,
+        1991
+      ],
+      "color": "red",
+      "badge": [
+        597,
+        1040
+      ],
+      "label": "The seam is cracked and open along its length, with rust inside. Clean, probe and wax it."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        1316,
+        221,
+        1582,
+        553
+      ],
+      "color": "amber",
+      "badge": [
+        1283,
+        210
+      ],
+      "label": "Rubber bung with cracked, crumbling edges. Replace it."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        1239,
+        641,
+        1371,
+        752
+      ],
+      "color": "amber",
+      "badge": [
+        1206,
+        630
+      ],
+      "label": "Hole with debris in it. Check it is not rusted out."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "source": "photos/2026-12_front-passenger-sill-seam_b.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-passenger-sill-seam_b_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        752,
+        33,
+        951,
+        1571
+      ],
+      "color": "red",
+      "badge": [
+        730,
+        22
+      ],
+      "label": "Seam opening with rust along its edge. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        1128,
+        1250,
+        1515,
+        1692
+      ],
+      "color": "amber",
+      "badge": [
+        1095,
+        1239
+      ],
+      "label": "Bung with cracked and broken pieces round it. Replace it."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        122,
+        1604,
+        575,
+        1936
+      ],
+      "color": "amber",
+      "badge": [
+        100,
+        1593
+      ],
+      "label": "Coating has peeled in a patch. Check the metal under it."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        1150,
+        1781,
+        1250,
+        1869
+      ],
+      "color": "amber",
+      "badge": [
+        1117,
+        1770
+      ],
+      "label": "Hole with debris in it. Check it."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "source": "photos/2026-12_rear-passenger-bracket-box_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-passenger-bracket-box_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        221,
+        221,
+        442,
+        1360
+      ],
+      "color": "red",
+      "badge": [
+        199,
+        210
+      ],
+      "label": "A black open gap along the seam, with rust showing. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        487,
+        951,
+        1327,
+        1150
+      ],
+      "color": "red",
+      "badge": [
+        465,
+        929
+      ],
+      "label": "A long slit along the member. Probe it, and look inside with a torch."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        22,
+        1394,
+        1659,
+        1725
+      ],
+      "color": "amber",
+      "badge": [
+        66,
+        1371
+      ],
+      "label": "Rusty, flaking edge along the lower flange. Probe it for thin metal."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        487,
+        1703,
+        641,
+        1836
+      ],
+      "color": "amber",
+      "badge": [
+        453,
+        1692
+      ],
+      "label": "Screw hole with rust round it. Check the metal is firm."
+    },
+    {
+      "n": 5,
+      "shape": "ellipse",
+      "box": [
+        476,
+        763,
+        686,
+        962
+      ],
+      "color": "amber",
+      "badge": [
+        442,
+        752
+      ],
+      "label": "Bolt in a boss. Identify it (suspension or subframe mount?) and probe round it."
+    }
+  ]
+}

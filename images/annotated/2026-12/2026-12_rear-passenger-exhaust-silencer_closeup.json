@@ -1,0 +1,38 @@
+{
+  "source": "photos/2026-12_rear-passenger-exhaust-silencer_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-passenger-exhaust-silencer_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        1040,
+        431,
+        1659,
+        630
+      ],
+      "color": "red",
+      "badge": [
+        1018,
+        420
+      ],
+      "label": "Crack along the top seam of the rear silencer. Look for black staining here."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        918,
+        686,
+        995,
+        885
+      ],
+      "color": "amber",
+      "badge": [
+        973,
+        763
+      ],
+      "label": "The pipe enters the silencer here. Check this joint for black staining."
+    }
+  ]
+}

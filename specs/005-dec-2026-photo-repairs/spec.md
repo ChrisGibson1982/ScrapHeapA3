@@ -62,6 +62,9 @@ As the owner, I want quotes for the structural areas so I can decide between ful
 | Is the orange jack head in the photos carrying weight? | Unknown. Asked in chat. |
 | Is it worth welding the whole car? | Undecided. Depends on quotes and what the car is worth. |
 
+- [Probe guide](../../docs/probe-guide.md)
+- [Exhaust parts notes](../../docs/exhaust-parts.md)
+
 ## Reference Links
 
 - [MOT manual: body structure and corrosion](https://www.gov.uk/guidance/mot-inspection-manual-for-private-passenger-and-light-commercial-vehicles/6-body-structure-and-general-items)

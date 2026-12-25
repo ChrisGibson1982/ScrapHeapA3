@@ -1,0 +1,70 @@
+{
+  "source": "photos/2026-12_rear-passenger-subframe-mounts_wide.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-passenger-subframe-mounts_wide_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        0,
+        774,
+        553,
+        1117
+      ],
+      "color": "amber",
+      "badge": [
+        33,
+        752
+      ],
+      "label": "Rusty, folded edge where two panels meet. Probe it."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        487,
+        874,
+        664,
+        1040
+      ],
+      "color": "amber",
+      "badge": [
+        453,
+        863
+      ],
+      "label": "Large bolt with rust round it. Identify it and probe the bracket."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        818,
+        1206,
+        962,
+        1360
+      ],
+      "color": "amber",
+      "badge": [
+        796,
+        1194
+      ],
+      "label": "Brake line and clip. Check the line for rust."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        1172,
+        1327,
+        1526,
+        1659
+      ],
+      "color": "amber",
+      "badge": [
+        1150,
+        1316
+      ],
+      "label": "Rubber exhaust hanger. Check for splits and that it is not stretched."
+    }
+  ]
+}

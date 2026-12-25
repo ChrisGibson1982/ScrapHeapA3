@@ -76,6 +76,12 @@ Video searches:
 - [Audi A3 8P exhaust flexi replacement](https://www.youtube.com/results?search_query=Audi+A3+2.0+TFSI+exhaust+flexi+replacement)
 - [Audi A3 8P rear subframe rust](https://www.youtube.com/results?search_query=Audi+A3+8P+rear+subframe+rust)
 
+## Guides
+
+- [Probe guide](probe-guide.md)
+- [Exhaust parts notes](exhaust-parts.md)
+- [MOT history](mot-history.md)
+
 ## Lifting
 
 - [Lift and stand points diagram](../images/reference/lift-points.png)

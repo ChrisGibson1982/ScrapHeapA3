@@ -30,6 +30,8 @@
 - [ ] T014 [US3] After a short drive and a heat cycle, recheck fixings and joints once cool
 - [ ] T015 [US3] Log parts used, date and photos in `logs/exhaust.md`
 - [ ] T016 [US1] Rear passenger silencer has a crack along its top seam (photo `photos/2026-12_rear-passenger-exhaust-silencer_closeup.jpg`). Check for black staining there and decide whether the silencer needs replacing
+- [ ] T017 [US2] Look up the part numbers for the flexi (or front pipe), gaskets and nuts by VIN with a parts supplier, and note them in `docs/exhaust-parts.md`. See that file for what is and is not verified
+- [ ] T018 [US3] Find the correct tightening torque for your engine in a workshop manual before tightening anything
 
 ## Notes
 - More tasks will be added by the owner later.

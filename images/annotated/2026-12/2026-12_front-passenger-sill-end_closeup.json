@@ -1,0 +1,70 @@
+{
+  "source": "photos/2026-12_front-passenger-sill-end_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_front-passenger-sill-end_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        564,
+        0,
+        752,
+        1725
+      ],
+      "color": "red",
+      "badge": [
+        542,
+        44
+      ],
+      "label": "Wide gap between the sill and the plastic undertray, with rusty layers along the seam."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        863,
+        774,
+        1460,
+        1504
+      ],
+      "color": "amber",
+      "badge": [
+        841,
+        763
+      ],
+      "label": "Torn plastic round the plug, with cracks. Replace the plug and check behind it."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        774,
+        1327,
+        973,
+        1736
+      ],
+      "color": "amber",
+      "badge": [
+        752,
+        1316
+      ],
+      "label": "Rusty lump and packed dirt in the gap. Clean out and probe."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        343,
+        2046,
+        885,
+        2212
+      ],
+      "color": "amber",
+      "badge": [
+        321,
+        2035
+      ],
+      "label": "Orange jack head at the sill end."
+    }
+  ]
+}

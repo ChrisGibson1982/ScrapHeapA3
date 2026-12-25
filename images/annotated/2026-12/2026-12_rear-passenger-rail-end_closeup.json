@@ -1,0 +1,70 @@
+{
+  "source": "photos/2026-12_rear-passenger-rail-end_closeup.jpg",
+  "output": "images/annotated/2026-12/2026-12_rear-passenger-rail-end_closeup_annotated.jpg",
+  "items": [
+    {
+      "n": 1,
+      "shape": "ellipse",
+      "box": [
+        365,
+        265,
+        973,
+        1493
+      ],
+      "color": "amber",
+      "badge": [
+        365,
+        243
+      ],
+      "label": "Exposed rusty patch where the underseal has peeled away. Probe it. If it goes soft, it needs a welder."
+    },
+    {
+      "n": 2,
+      "shape": "ellipse",
+      "box": [
+        630,
+        111,
+        1051,
+        365
+      ],
+      "color": "red",
+      "badge": [
+        619,
+        100
+      ],
+      "label": "The seam has opened at the top, with grass and debris packed inside. Probe and clean it out."
+    },
+    {
+      "n": 3,
+      "shape": "ellipse",
+      "box": [
+        1283,
+        1327,
+        1571,
+        1659
+      ],
+      "color": "amber",
+      "badge": [
+        1250,
+        1316
+      ],
+      "label": "Rubber bung with a hole through the centre. Replace it."
+    },
+    {
+      "n": 4,
+      "shape": "ellipse",
+      "box": [
+        1239,
+        1825,
+        1327,
+        1902
+      ],
+      "color": "amber",
+      "badge": [
+        1206,
+        1814
+      ],
+      "label": "Small hole with debris in it. Check whether it is a drain or screw hole, and that the metal round it is firm."
+    }
+  ]
+}

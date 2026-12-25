@@ -38,7 +38,7 @@ To update: edit the Status cell (for example `Acquired (2027-01-10)`), or tell C
 | L06 | Mechanic's creeper | Needed | Now | 003 | Easier, cleaner monthly checks. |
 | L08 | Slotted rubber pads (for the stands) | Needed | Now | 003 | Protects the sill pinch weld. Match to the 8P pinch weld. |
 | L09 | Hardwood blocks (for the jack head) | Needed | Now | 003 | Spreads load on the subframe. |
-| L10 | Drive-on ramps (rated for the car) with chocks | Needed | Now | 003 | Lets you inspect without loading the body. Check the rating against the car's weight. |
+| L10 | Drive-on ramps (rated for the car) with chocks | Needed | Now | 003 | Lets you inspect without loading the body. Needs a max tyre width of at least 205 mm (225 mm if on 17s) and a 2 tonne pair rating. See `docs/ramps.md`; the Draper 2 Tonne Wide ramps at about £84 are the cheapest set found that fit. |
 | L07 | Two more axle stands (4 in total) | Needed | Later | 003 | Optional. Lets you support front and rear together for a full underside look. |
 
 ## Inspection

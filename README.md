@@ -38,6 +38,7 @@ MOT history: [`docs/mot-history.md`](docs/mot-history.md). Next MOT expires 24 N
 - [Probe guide](docs/probe-guide.md): how to test each area
 - [Repair priorities and costs](docs/repair-priorities.md)
 - [Shopping list](docs/shopping-list.md)
+- [Ramps: options and prices](docs/ramps.md)
 - [Wear points at 194k miles](docs/wear-points.md)
 - [Photo checklist](docs/photo-checklist.md)
 - [Summary for helpers](docs/summary.md)

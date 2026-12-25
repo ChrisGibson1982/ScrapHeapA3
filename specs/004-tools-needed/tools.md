@@ -38,7 +38,7 @@ To update: edit the Status cell (for example `Acquired (2027-01-10)`), or tell C
 | L06 | Mechanic's creeper | Needed | Now | 003 | Easier, cleaner monthly checks. |
 | L08 | Slotted rubber pads (for the stands) | Needed | Now | 003 | Protects the sill pinch weld. Match to the 8P pinch weld. |
 | L09 | Hardwood blocks (for the jack head) | Needed | Now | 003 | Spreads load on the subframe. |
-| L10 | Drive-on ramps (rated for the car) with chocks | Needed | Now | 003 | Lets you inspect without loading the body. Needs a max tyre width of at least 205 mm (225 mm if on 17s) and a 2 tonne pair rating. See `docs/ramps.md`; the Draper 2 Tonne Wide ramps at about £84 are the cheapest set found that fit. |
+| L10 | Drive-on ramps (rated for the car) with chocks | Needed | Now | 003 | Lets you inspect without loading the body. Needs a max tyre width of at least 205 mm (225 mm if on 17s) and a 2 tonne pair rating. See `docs/ramps.md`; the Draper 2 Tonne Wide ramps at about £84 are the cheapest set found that fit. [Draper 2 Tonne Wide Car Ramps (ITS)](https://its.co.uk/pd/draper-2-tonne-wide-car-ramps-pack-of-2-_dra20232.htm), £83.99 inc VAT, 225 mm max tyre, 265 mm high. Check stock first. |
 | L07 | Two more axle stands (4 in total) | Needed | Later | 003 | Optional. Lets you support front and rear together for a full underside look. |
 
 ## Inspection
@@ -109,8 +109,8 @@ All Needed. Product examples are in `specs/001-underside-rust/plan.md`. Parts th
 | M08 | Pop rivets or self-tapping screws | Needed | Dry | 001 | |
 | M09 | Seam sealer | Needed | Dry | 001 | |
 | M10 | Topcoat paint | Needed | Dry | 001 | Match the underside or arch colour. |
-| M11 | Cavity wax | Needed | Dry | 001 | Wax into the sills through drain and access holes. |
-| M12 | Wax-based underbody coating | Needed | Dry | 001 | Rather than bitumen underseal. |
+| M11 | Cavity wax | Needed | Dry | 001 | Wax into the sills through drain and access holes. Example: [Bilt Hamber Dynax S50](https://www.bilthamber.com/dynax-s50), comes with an extension straw. Other brands: see the [Jenolite guide](https://www.jenolite.com/blogs/rust-corrosion/best-wax-oil-spray). |
+| M12 | Wax-based underbody coating | Needed | Dry | 001 | Rather than bitumen underseal. Example: Dynax UB (underbody wax). I have no verified link for it; the [Jenolite guide](https://www.jenolite.com/blogs/rust-corrosion/best-underbody-coating) compares options. |
 | M14 | Cavity wax spray wand (flexible extension lance) | Needed | Dry | 001, 005 | Reaches inside sills and box sections. Some wax cans come with one; check before buying a separate one. |
 | M15 | Replacement rubber body plugs (bungs) | Needed | Dry | 005 | Buy after identifying the hole size and a VIN lookup; see `docs/shopping-list.md`. |
 | M13 | Masking tape, rags, wire wool, plastic sheet, cardboard (for patch templates) | Needed | Now | 001, 002 | |

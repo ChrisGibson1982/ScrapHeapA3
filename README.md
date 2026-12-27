@@ -35,6 +35,7 @@ MOT history: [`docs/mot-history.md`](docs/mot-history.md). Next MOT expires 24 N
 
 ## Guides
 
+- [Printable how-to guides](guides/README.md): one A4 page per task
 - [Do this next](docs/next-steps.md): the ordered to-do list
 - [Probe guide](docs/probe-guide.md): how to test each area
 - [Monthly routine](docs/monthly-routine.md)

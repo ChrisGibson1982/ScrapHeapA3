@@ -1,6 +1,6 @@
 # Do this next
 
-A single ordered list pulled from the five features, written 25 Dec 2026. The full task lists are in `specs/`. Update this file as things get done.
+Printable A4 how-to sheets for most steps are in [`guides/`](../guides/README.md). A single ordered list pulled from the five features, written 25 Dec 2026. The full task lists are in `specs/`. Update this file as things get done.
 
 ## Now, in the wet
 

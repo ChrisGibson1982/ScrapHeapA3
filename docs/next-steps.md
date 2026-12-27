@@ -31,6 +31,7 @@ A single ordered list pulled from the five features, written 25 Dec 2026. The fu
 
 - **001 T010-T016** (cutting a patch, adhesive and rivets): only for non-structural panels. Do **not** use them on the structural driver's side areas. They were written before the December photos.
 - **001 T005, 003 T004, 002 T002:** now say to use ramps rather than stands.
+- **Replacements:** 005 T030-T033 (seeing behind the liner, Firm vs structural areas, and re-opening the jack points after repair).
 
 ## Later and ongoing
 

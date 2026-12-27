@@ -54,6 +54,15 @@ Tool list: [`specs/004-tools-needed/tools.md`](../004-tools-needed/tools.md). Ph
 - [ ] T028 Re-photograph each treated area after a month and compare to the December photos
 - [ ] T029 Add every area to the monthly check (feature 003) and rate it each month
 
+## Phase 8: Replacements for tasks that no longer fit (added 27 Dec 2026)
+
+Feature 001 was written before the December photos. These tasks replace the parts of it that do not suit the driver's side damage.
+
+- [ ] T030 [US1] Plan how to see behind the front driver's arch liner (replaces 001 T005, which assumed stands with the wheel off). Options: ramps with the steering on full lock to reach the liner fixings from the wheel arch, or leave it for the welder to see on their lift (tell them first, 001 T028). Do not lift on the driver's side sill points
+- [ ] T031 [US2] For each area that probes Firm and is non-structural, choose between wax only or a protective patch. A patch uses 001 T010-T016
+- [ ] T032 [US3] For each structural area that probes Soft or Holed, do not repair it with adhesive, rivets, filler or brazing (MOT manual). Hold it for the welder (T022) and keep it clean and protected meanwhile (T012, T026)
+- [ ] T033 [US3] After the driver's side is repaired, confirm the sill and jack points are sound, then update the lifting guide and diagram and remove the do-not-load markers (`tools/draw_lift_points_diagram.py`, `BLOCKED`)
+
 ## Notes
 - More tasks will be added by the owner later.
 - Stop and re-assess if probing shows more damage than the photos suggest.

@@ -23,13 +23,13 @@
 
 > Blocked until the weather is dry (see T001). It is wet at the moment, so inspection (Phase 2) and the monthly checks in feature 003 come first.
 
-- [ ] T010 [US1] Remove loose underseal, flaking paint and rust around the hole back to sound metal
-- [ ] T011 [US1] Apply rust converter to remaining surface rust and leave to cure per product instructions
-- [ ] T012 [US1] Prime cleaned metal with zinc-rich or epoxy primer
-- [ ] T013 [US1] Cut and shape a steel patch (or fit a repair panel) to overlap the hole onto sound metal
+- [ ] T010 [US1] Remove loose underseal, flaking paint and rust around the hole back to sound metal **Only on areas that probe Firm and are non-structural. Structural areas follow feature 005 Phase 5 and 8.**
+- [ ] T011 [US1] Apply rust converter to remaining surface rust and leave to cure per product instructions **Only on areas that probe Firm and are non-structural. Structural areas follow feature 005 Phase 5 and 8.**
+- [ ] T012 [US1] Prime cleaned metal with zinc-rich or epoxy primer **Only on areas that probe Firm and are non-structural. Structural areas follow feature 005 Phase 5 and 8.**
+- [ ] T013 [US1] Cut and shape a steel patch (or fit a repair panel) to overlap the hole onto sound metal **Only on areas that probe Firm and are non-structural. Structural areas follow feature 005 Phase 5 and 8.**
 - [ ] T014 [US1] Bond the patch with panel adhesive and fix with rivets or self-tapping screws. **Non-structural panels only** (for example the outer arch skin well away from any mounting point). Do not use on sills, box sections or anywhere within 30cm of a mounting; see T024-T029.
-- [ ] T015 [US1] Seal patch edges and seams with seam sealer
-- [ ] T016 [US1] Topcoat the repair and take after photos
+- [ ] T015 [US1] Seal patch edges and seams with seam sealer **Only on areas that probe Firm and are non-structural. Structural areas follow feature 005 Phase 5 and 8.**
+- [ ] T016 [US1] Topcoat the repair and take after photos **Only on areas that probe Firm and are non-structural. Structural areas follow feature 005 Phase 5 and 8.**
 
 ## Phase 4: Protection (US3)
 

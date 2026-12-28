@@ -8,7 +8,7 @@
 - [ ] T001 [US1] Read through `tools.md` and change any item you already own to Acquired
 - [ ] T002 [US1] Say whether you already have a Torx set (I06) and drill bits (R10). Ratchet (E02) is confirmed: 3/4 drive
 - [ ] T020 [US1] Check the drive size of your sockets against the 3/4 drive ratchet and 1/2 drive torque wrench, and add a reducer or adaptor to `tools.md` if needed
-- [ ] T003 [US1] Decide between cordless (Makita 18V bare tool) and mains for the angle grinder (R04)
+- [ ] T003 [US1] Decide between cordless (Makita 18V bare tool) and mains for the angle grinder (R04), or choose the budget rotary tool route (R18-R20)
 
 ## Phase 2: Buy Now items (US2)
 

@@ -5,6 +5,7 @@ The one place to see what is owned and what is still to get for features 001 (un
 **Status**
 - **Acquired**: the owner has told us he owns it.
 - **Needed**: not known to be owned yet. If you already have it, change it to Acquired.
+- **TBD**: an optional or budget alternative. Not decided yet, so don't buy until the owner chooses.
 
 **When**
 - **Now**: usable in wet weather, for inspection and exhaust diagnosis.
@@ -77,6 +78,9 @@ To update: edit the Status cell (for example `Acquired (2027-01-10)`), or tell C
 | R15 | Disposable paint brushes | Needed | Dry | 001 | For converter and primer. |
 | R16 | Cavity wax kit: spray gun with flexible lance, or aerosol with extension probe | Needed | Dry | 001 | Reaches inside the sills. |
 | R17 | Air compressor | Needed | Dry | 001 | Only needed for a compressed-air wax or underbody coating gun. Not essential if you use aerosols with a flexible probe. |
+| R18 | Rotary multi-tool (Dremel type), budget alternative to the angle grinder (R04) | TBD | Dry | 001 | Suits small spots, seam edges and tight corners. Too slow for big areas. Not for the structural driver's side areas. Brand and model not chosen. |
+| R19 | Rotary tool accessories: abrasive and wire brushes, grinding stones, cut-off discs | TBD | Dry | 001 | Consumables for R18. Exact names and sizes to be confirmed once the rotary tool is chosen. Keep wire brushes away from rubber bungs and seals. |
+| R20 | Wire cup brush and wire wheel for the Makita drill (see R03) | TBD | Dry | 001 | The cheapest way to strip flaking underseal and surface rust on larger areas, with or without the angle grinder. Same item as R03. |
 
 ## Exhaust
 

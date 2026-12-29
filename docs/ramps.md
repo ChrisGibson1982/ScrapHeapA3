@@ -2,6 +2,15 @@
 
 Written 25 Dec 2026 for feature 004 task T021. Prices were read from the retailers' pages today and are not guaranteed current. Stock and delivery were not shown.
 
+## Fit check for your tyres (29 Dec 2026)
+
+Your tyres are **225/40 R18**, so the nominal width is **225 mm**. That sits exactly on the Draper ramps' 225 mm limit, so it is **marginal, not a confirmed fit**.
+
+- The tread is usually a little narrower than the nominal figure, but the real width depends on the rim. Measure the tread across the widest part with a tape. If it is 220 mm or under, the Draper ramps should take it. If it is close to 225 mm or over, don't buy them.
+- The ITS page doesn't say whether 225 mm is the tread or the full width, or what the ramp channel is. Check with the seller before ordering.
+- The Halfords (185 mm) and B&Q (200 mm) ramps are too narrow for 225 mm tyres.
+- The Sealey CAR3000LR (250 mm) is wide enough but only 80 mm high. With 40-profile tyres and alloys, check the front splitter and undertray clearance before using any ramp with a 16.5 degree slope.
+
 ## What matters for your car
 
 - **Weight:** an auto-data page for an 8P-facelift 2.0 TFSI quattro S tronic gives a kerb weight of **1,455 kg**. Yours is an earlier front-wheel-drive car, so probably a bit lighter, but I have not verified it. Check the figure in your V5C or on the door pillar plate. A [Haynes guide](https://www.haynes.com/en-gb/tips-tutorials/car-ramps-are-they-safe) says to pick ramps that support more than half the car's weight. Ramps only carry one axle at a time, so any **2 tonne per pair** set is enough.
@@ -39,6 +48,6 @@ A [Haynes guide](https://www.haynes.com/en-gb/tips-tutorials/car-ramps-are-they-
 
 ## Next steps
 
-1. Check your tyre size on the sidewall and tell me, and I will confirm which ramps fit.
+1. ~~Check your tyre size.~~ Done: the car has **225/40 R18** tyres (sidewall photo, 29 Dec 2026). See the fit note above.
 2. Check one set in a shop, or read recent reviews and the retailer's stock, before ordering.
 3. Update `specs/004-tools-needed/tools.md` item L10 from Needed to Acquired when you buy.

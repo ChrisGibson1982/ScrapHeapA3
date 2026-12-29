@@ -4,8 +4,8 @@ Printable A4 how-to sheets for most steps are in [`guides/`](../guides/README.md
 
 ## Now, in the wet
 
-1. **Buy ramps, chocks and rubber pads** (004 T021). Check your tyre size first. [`docs/ramps.md`](ramps.md)
-2. **Tell me your tyre size, and your socket drive size** (004 T020).
+1. **Buy ramps, chocks and rubber pads** (004 T021). Tyres are 225/40 R18, so measure the tread width before buying (see the fit note in ramps.md). [`docs/ramps.md`](ramps.md)
+2. **Tell me your socket drive size** (004 T020).
 3. **Clear mud and moss** from the front driver's arch edge and sill end, and the gap by the front passenger undertray (005 T012-T013).
 4. **Probe every area** with a screwdriver, using the [probe guide](probe-guide.md) (005 T004-T011, 001 T024-T025). Rear driver's side first.
 5. **Photos I still need:** ramp shots, the rear axle from behind, the large bolt at the rear driver's side, the arch liners removed. [`docs/photo-checklist.md`](photo-checklist.md)

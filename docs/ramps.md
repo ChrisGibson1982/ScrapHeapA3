@@ -51,3 +51,17 @@ A [Haynes guide](https://www.haynes.com/en-gb/tips-tutorials/car-ramps-are-they-
 1. ~~Check your tyre size.~~ Done: the car has **225/40 R18** tyres (sidewall photo, 29 Dec 2026). See the fit note above.
 2. Check one set in a shop, or read recent reviews and the retailer's stock, before ordering.
 3. Update `specs/004-tools-needed/tools.md` item L10 from Needed to Acquired when you buy.
+
+## Wider alternatives (30 Dec 2026)
+
+Searched for ramps wider than the Draper 20232 (225 mm), for 225/40 R18 tyres. Prices are as shown on the retailer pages. Stock was not shown.
+
+| Ramps | Price | Max tyre | Height | Slope | Verdict |
+|---|---|---|---|---|---|
+| [Draper 2.5 Tonne Car Ramps, pair (21147)](https://www.drapertools.com/product/21147/car-ramps-2-5-tonne-pair/) | £89.99 (page metadata also lists £99.99, so check at checkout) | **240 mm** | 218 mm | 17 degrees | Best fit found: 15 mm more room than the 20232. Lower, so less room under the car. |
+| Draper 2 Tonne Wide (20232) | £83.99 inc VAT | 225 mm (page doesn't say tread or overall) | 265 mm | 16.5 degrees | Marginal: your tread measured about 220 mm. |
+| Cougar CG-CRW25 2.5 Tonne | £40 | listed as "20cm (ID) tyre width" | 250 mm | not listed | Too narrow for 225 mm tyres. |
+| Sirius Wide 2.5 Tonne | £39.95 inc VAT | not stated; platform 205 mm | 250 mm | not listed | Too narrow. |
+| Sealey CAR3000LR | £67.14 inc VAT | 250 mm | 80 mm | | Too low to work under. |
+
+I could not find a 250 mm or wider ramp that is also tall enough to work under in the price range.
